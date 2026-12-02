@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Privacy Manifest for Wave RSS Reader -->
+    <!-- Required for iOS 17+ App Store submission -->
+    
+    <!-- API Types Used -->
+    <key>NSPrivacyAccessedAPITypes</key>
+    <array>
+        <!-- File timestamp APIs -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <!-- C617.1: Access app-created files and directories -->
+                <string>C617.1</string>
+            </array>
+        </dict>
+        
+        <!-- User defaults APIs -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <!-- CA92.1: Access user preferences for app functionality -->
+                <string>CA92.1</string>
+            </array>
+        </dict>
+        
+        <!-- Disk space APIs -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <!-- E174.1: Display disk space to user for cache management -->
+                <string>E174.1</string>
+            </array>
+        </dict>
+        
+        <!-- System boot time APIs -->
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategorySystemBootTime</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <!-- 35F9.1: Measure time for app functionality -->
+                <string>35F9.1</string>
+            </array>
+        </dict>
+    </array>
+    
+    <!-- Tracking Domains (None) -->
+    <key>NSPrivacyTracking</key>
+    <false/>
+    
+    <!-- Collected Data Types (None) -->
+    <key>NSPrivacyCollectedDataTypes</key>
+    <array>
+        <!-- Wave does not collect any user data -->
+        <!-- All data stays local on device or syncs via iCloud (user's private database) -->
+    </array>
+    
+    <!-- Tracking Domains (None) -->
+    <key>NSPrivacyTrackingDomains</key>
+    <array>
+        <!-- Wave does not track users or connect to analytics services -->
+    </array>
+</dict>
+</plist>

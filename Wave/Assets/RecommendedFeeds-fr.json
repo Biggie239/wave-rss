@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Technologie",
+    "icon": "laptopcomputer",
+    "gradientColors": [
+      "blue",
+      "cyan"
+    ],
+    "feeds": [
+      {
+        "title": "Numerama",
+        "url": "https://www.numerama.com/feed/",
+        "description": "Numérique, tech et société"
+      },
+      {
+        "title": "Frandroid",
+        "url": "https://www.frandroid.com/feed",
+        "description": "Smartphones, tests et bons plans"
+      },
+      {
+        "title": "01net",
+        "url": "https://www.01net.com/feed/",
+        "description": "Actualité high-tech et tests"
+      },
+      {
+        "title": "Clubic",
+        "url": "https://www.clubic.com/feed/news.rss",
+        "description": "Actualité informatique et numérique"
+      },
+      {
+        "title": "Journal du Geek",
+        "url": "https://www.journaldugeek.com/feed/",
+        "description": "High-tech et culture geek"
+      },
+      {
+        "title": "Les Numériques",
+        "url": "https://www.lesnumeriques.com/rss.xml",
+        "description": "Tests et comparatifs high-tech"
+      },
+      {
+        "title": "MacGeneration",
+        "url": "https://www.macg.co/news/feed",
+        "description": "L'actualité Apple"
+      },
+      {
+        "title": "Génération-NT",
+        "url": "https://www.generation-nt.com/export/rss.xml",
+        "description": "Actualité high-tech, mobile et jeux vidéo"
+      },
+      {
+        "title": "Presse-citron",
+        "url": "https://www.presse-citron.net/feed/",
+        "description": "Tech, web et innovation"
+      },
+      {
+        "title": "LinuxFr.org",
+        "url": "https://linuxfr.org/news.atom",
+        "description": "Logiciel libre et Linux"
+      }
+    ]
+  },
+  {
+    "name": "Nachrichten",
+    "icon": "newspaper.fill",
+    "gradientColors": [
+      "red",
+      "orange"
+    ],
+    "feeds": [
+      {
+        "title": "franceinfo",
+        "url": "https://www.francetvinfo.fr/titres.rss",
+        "description": "L'actualité en continu"
+      },
+      {
+        "title": "France 24",
+        "url": "https://www.france24.com/fr/rss",
+        "description": "L'actualité internationale"
+      },
+      {
+        "title": "RFI",
+        "url": "https://www.rfi.fr/fr/rss",
+        "description": "Le monde et l'Afrique"
+      },
+      {
+        "title": "20 Minutes",
+        "url": "https://www.20minutes.fr/feeds/rss-une.xml",
+        "description": "L'essentiel de l'actualité"
+      },
+      {
+        "title": "Le HuffPost",
+        "url": "https://www.huffingtonpost.fr/feeds/index.xml",
+        "description": "Actualité, politique et société"
+      },
+      {
+        "title": "BFMTV",
+        "url": "https://www.bfmtv.com/rss/news-24-7/",
+        "description": "L'info en direct"
+      },
+      {
+        "title": "France Inter",
+        "url": "https://www.radiofrance.fr/franceinter/rss",
+        "description": "L'actualité de la radio publique"
+      },
+      {
+        "title": "RTBF Info",
+        "url": "https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml",
+        "description": "L'actualité vue de Belgique"
+      },
+      {
+        "title": "RTS Info",
+        "url": "https://www.rts.ch/info/toute-info/?format=rss/news",
+        "description": "L'actualité vue de Suisse"
+      },
+      {
+        "title": "Radio-Canada",
+        "url": "https://ici.radio-canada.ca/rss/4159",
+        "description": "L'actualité vue du Canada"
+      }
+    ]
+  },
+  {
+    "name": "Wissenschaft",
+    "icon": "atom",
+    "gradientColors": [
+      "green",
+      "mint"
+    ],
+    "feeds": [
+      {
+        "title": "Futura",
+        "url": "https://www.futura-sciences.com/rss/actualites.xml",
+        "description": "Sciences, santé et environnement"
+      },
+      {
+        "title": "Sciences et Avenir",
+        "url": "https://www.sciencesetavenir.fr/rss.xml",
+        "description": "L'actualité scientifique"
+      },
+      {
+        "title": "Science & Vie",
+        "url": "https://www.science-et-vie.com/feed",
+        "description": "Comprendre la science"
+      },
+      {
+        "title": "CNRS Le journal",
+        "url": "https://lejournal.cnrs.fr/rss",
+        "description": "La recherche racontée par le CNRS"
+      },
+      {
+        "title": "Techno-Science",
+        "url": "https://www.techno-science.net/include/news.xml",
+        "description": "Sciences et techniques au quotidien"
+      },
+      {
+        "title": "Sciencepost",
+        "url": "https://sciencepost.fr/feed/",
+        "description": "Découvertes et curiosités"
+      },
+      {
+        "title": "franceinfo Sciences",
+        "url": "https://www.francetvinfo.fr/sciences.rss",
+        "description": "Sciences, espace et santé"
+      },
+      {
+        "title": "Ciel & Espace",
+        "url": "https://www.cieletespace.fr/rss",
+        "description": "Astronomie et conquête spatiale"
+      },
+      {
+        "title": "RTS Sciences-Tech",
+        "url": "https://www.rts.ch/info/sciences-tech/?format=rss/news",
+        "description": "Sciences et technologies vues de Suisse"
+      },
+      {
+        "title": "Radio-Canada Science",
+        "url": "https://ici.radio-canada.ca/rss/4165",
+        "description": "La science vue du Canada"
+      }
+    ]
+  },
+  {
+    "name": "Sport",
+    "icon": "sportscourt.fill",
+    "gradientColors": [
+      "orange",
+      "yellow"
+    ],
+    "feeds": [
+      {
+        "title": "L'Équipe",
+        "url": "https://dwh.lequipe.fr/api/edito/rss?path=/",
+        "description": "Toute l'actualité du sport"
+      },
+      {
+        "title": "RMC Sport",
+        "url": "https://rmcsport.bfmtv.com/rss/fil-sport/",
+        "description": "Football et sport en continu"
+      },
+      {
+        "title": "franceinfo Sport",
+        "url": "https://www.francetvinfo.fr/sports.rss",
+        "description": "Le sport sur le service public"
+      },
+      {
+        "title": "Foot Mercato",
+        "url": "https://www.footmercato.net/flux-rss",
+        "description": "Transferts et actualité du football"
+      },
+      {
+        "title": "20 Minutes Sport",
+        "url": "https://www.20minutes.fr/feeds/rss-sport.xml",
+        "description": "Résultats et actualité sportive"
+      },
+      {
+        "title": "Rugbyrama",
+        "url": "https://www.rugbyrama.fr/rss.xml",
+        "description": "Tout le rugby"
+      },
+      {
+        "title": "Motorsport.com",
+        "url": "https://fr.motorsport.com/rss/all/news/",
+        "description": "Formule 1, MotoGP et sport auto"
+      },
+      {
+        "title": "Basket USA",
+        "url": "https://www.basketusa.com/feed/",
+        "description": "La NBA en français"
+      },
+      {
+        "title": "RTBF Sport",
+        "url": "https://rss.rtbf.be/article/rss/highlight_rtbf_sport.xml",
+        "description": "Le sport vu de Belgique"
+      },
+      {
+        "title": "RTS Sport",
+        "url": "https://www.rts.ch/sport/?format=rss/news",
+        "description": "Le sport vu de Suisse"
+      }
+    ]
+  },
+  {
+    "name": "Unterhaltung",
+    "icon": "film.fill",
+    "gradientColors": [
+      "indigo",
+      "purple"
+    ],
+    "feeds": [
+      {
+        "title": "Écran Large",
+        "url": "https://www.ecranlarge.com/rss",
+        "description": "Cinéma et séries"
+      },
+      {
+        "title": "CinéSérie",
+        "url": "https://www.cineserie.com/feed/",
+        "description": "Films, séries et streaming"
+      },
+      {
+        "title": "Trois Couleurs",
+        "url": "https://www.troiscouleurs.fr/feed/",
+        "description": "Le magazine du cinéma"
+      },
+      {
+        "title": "Jeuxvideo.com",
+        "url": "https://www.jeuxvideo.com/rss/rss.xml",
+        "description": "Toute l'actualité du jeu vidéo"
+      },
+      {
+        "title": "ActuGaming",
+        "url": "https://www.actugaming.net/feed/",
+        "description": "Jeux vidéo : actus et tests"
+      },
+      {
+        "title": "Gameblog",
+        "url": "https://www.gameblog.fr/rssmap/rss_all.xml",
+        "description": "Jeux vidéo et pop culture"
+      },
+      {
+        "title": "Konbini",
+        "url": "https://www.konbini.com/feed/",
+        "description": "Pop culture et tendances"
+      },
+      {
+        "title": "Rolling Stone",
+        "url": "https://www.rollingstone.fr/feed/",
+        "description": "Musique et culture"
+      },
+      {
+        "title": "Tsugi",
+        "url": "https://www.tsugi.fr/feed/",
+        "description": "Musiques électroniques et indé"
+      },
+      {
+        "title": "Le Gorafi",
+        "url": "https://www.legorafi.fr/feed/",
+        "description": "L'info satirique"
+      }
+    ]
+  }
+]

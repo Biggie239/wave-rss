@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Technologie",
+    "icon": "laptopcomputer",
+    "gradientColors": [
+      "blue",
+      "cyan"
+    ],
+    "feeds": [
+      {
+        "title": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml",
+        "description": "Tech, gadgets and culture"
+      },
+      {
+        "title": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/index",
+        "description": "Technology, science and policy in depth"
+      },
+      {
+        "title": "TechCrunch",
+        "url": "https://techcrunch.com/feed/",
+        "description": "Startups and the tech industry"
+      },
+      {
+        "title": "Engadget",
+        "url": "https://www.engadget.com/rss.xml",
+        "description": "Consumer tech news and reviews"
+      },
+      {
+        "title": "Hacker News",
+        "url": "https://news.ycombinator.com/rss",
+        "description": "What the tech community is reading"
+      },
+      {
+        "title": "9to5Mac",
+        "url": "https://9to5mac.com/feed/",
+        "description": "Apple news and rumors"
+      },
+      {
+        "title": "MacRumors",
+        "url": "https://feeds.macrumors.com/MacRumors-All",
+        "description": "Apple news, rumors and buying advice"
+      },
+      {
+        "title": "The Register",
+        "url": "https://www.theregister.com/headlines.atom",
+        "description": "Enterprise tech with attitude"
+      },
+      {
+        "title": "Android Central",
+        "url": "https://www.androidcentral.com/feed",
+        "description": "Android phones, apps and wearables"
+      },
+      {
+        "title": "Tom's Hardware",
+        "url": "https://www.tomshardware.com/feeds/all",
+        "description": "PC hardware news and reviews"
+      }
+    ]
+  },
+  {
+    "name": "Nachrichten",
+    "icon": "newspaper.fill",
+    "gradientColors": [
+      "red",
+      "orange"
+    ],
+    "feeds": [
+      {
+        "title": "BBC News",
+        "url": "https://feeds.bbci.co.uk/news/rss.xml",
+        "description": "World news from the BBC"
+      },
+      {
+        "title": "NPR",
+        "url": "https://feeds.npr.org/1001/rss.xml",
+        "description": "News from US public radio"
+      },
+      {
+        "title": "The Guardian",
+        "url": "https://www.theguardian.com/world/rss",
+        "description": "World news from London"
+      },
+      {
+        "title": "Al Jazeera",
+        "url": "https://www.aljazeera.com/xml/rss/all.xml",
+        "description": "Global news from Doha"
+      },
+      {
+        "title": "Deutsche Welle",
+        "url": "https://rss.dw.com/rdf/rss-en-all",
+        "description": "Germany and the world"
+      },
+      {
+        "title": "PBS News",
+        "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+        "description": "Headlines from PBS News Hour"
+      },
+      {
+        "title": "CBC News",
+        "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+        "description": "Top stories from Canada"
+      },
+      {
+        "title": "ABC News Australia",
+        "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+        "description": "Top stories from Australia"
+      },
+      {
+        "title": "Axios",
+        "url": "https://api.axios.com/feed/",
+        "description": "Smart brevity on politics and business"
+      },
+      {
+        "title": "ProPublica",
+        "url": "https://www.propublica.org/feeds/propublica/main",
+        "description": "Investigative journalism"
+      }
+    ]
+  },
+  {
+    "name": "Wissenschaft",
+    "icon": "atom",
+    "gradientColors": [
+      "green",
+      "mint"
+    ],
+    "feeds": [
+      {
+        "title": "NASA",
+        "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+        "description": "News from the US space agency"
+      },
+      {
+        "title": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/rss/all.xml",
+        "description": "Latest research news"
+      },
+      {
+        "title": "Phys.org",
+        "url": "https://phys.org/rss-feed/",
+        "description": "Physics, earth science and technology"
+      },
+      {
+        "title": "Quanta Magazine",
+        "url": "https://api.quantamagazine.org/feed/",
+        "description": "Math and science in depth"
+      },
+      {
+        "title": "Science News",
+        "url": "https://www.sciencenews.org/feed",
+        "description": "Independent science journalism"
+      },
+      {
+        "title": "Live Science",
+        "url": "https://www.livescience.com/feeds/all",
+        "description": "Discoveries explained"
+      },
+      {
+        "title": "Popular Science",
+        "url": "https://www.popsci.com/feed/",
+        "description": "Science and technology for everyone"
+      },
+      {
+        "title": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/rss/science-nature/",
+        "description": "Science and nature stories"
+      },
+      {
+        "title": "MIT News",
+        "url": "https://news.mit.edu/rss/feed",
+        "description": "Research news from MIT"
+      },
+      {
+        "title": "Universe Today",
+        "url": "https://www.universetoday.com/feed/",
+        "description": "Space and astronomy news"
+      }
+    ]
+  },
+  {
+    "name": "Sport",
+    "icon": "sportscourt.fill",
+    "gradientColors": [
+      "orange",
+      "yellow"
+    ],
+    "feeds": [
+      {
+        "title": "ESPN",
+        "url": "https://www.espn.com/espn/rss/news",
+        "description": "Top sports headlines"
+      },
+      {
+        "title": "BBC Sport",
+        "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+        "description": "Sport from the BBC"
+      },
+      {
+        "title": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/rss/",
+        "description": "Scores, news and analysis"
+      },
+      {
+        "title": "CBS Sports",
+        "url": "https://www.cbssports.com/rss/headlines/",
+        "description": "Headlines from CBS Sports"
+      },
+      {
+        "title": "The Guardian Sport",
+        "url": "https://www.theguardian.com/sport/rss",
+        "description": "Sport from the Guardian"
+      },
+      {
+        "title": "SB Nation",
+        "url": "https://www.sbnation.com/rss/index.xml",
+        "description": "Sports news and fan communities"
+      },
+      {
+        "title": "Sporting News",
+        "url": "https://www.sportingnews.com/us/rss",
+        "description": "News across the major leagues"
+      },
+      {
+        "title": "Formula 1",
+        "url": "https://www.formula1.com/content/fom-website/en/latest/all.xml",
+        "description": "Official Formula 1 news"
+      },
+      {
+        "title": "MLB.com",
+        "url": "https://www.mlb.com/feeds/news/rss.xml",
+        "description": "Official baseball news"
+      },
+      {
+        "title": "Autosport",
+        "url": "https://www.autosport.com/rss/feed/all",
+        "description": "Motorsport news"
+      }
+    ]
+  },
+  {
+    "name": "Unterhaltung",
+    "icon": "film.fill",
+    "gradientColors": [
+      "indigo",
+      "purple"
+    ],
+    "feeds": [
+      {
+        "title": "Variety",
+        "url": "https://variety.com/feed/",
+        "description": "Film, TV and the business behind them"
+      },
+      {
+        "title": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/feed/",
+        "description": "Hollywood news and reviews"
+      },
+      {
+        "title": "Deadline",
+        "url": "https://deadline.com/feed/",
+        "description": "Breaking entertainment news"
+      },
+      {
+        "title": "IndieWire",
+        "url": "https://www.indiewire.com/feed/",
+        "description": "Independent film and TV"
+      },
+      {
+        "title": "Rolling Stone",
+        "url": "https://www.rollingstone.com/feed/",
+        "description": "Music, culture and politics"
+      },
+      {
+        "title": "Pitchfork",
+        "url": "https://pitchfork.com/feed/feed-news/rss",
+        "description": "Music news and reviews"
+      },
+      {
+        "title": "NME",
+        "url": "https://www.nme.com/feed",
+        "description": "Music, film and pop culture"
+      },
+      {
+        "title": "IGN",
+        "url": "https://feeds.feedburner.com/ign/all",
+        "description": "Games, movies and TV"
+      },
+      {
+        "title": "Polygon",
+        "url": "https://www.polygon.com/rss/index.xml",
+        "description": "Games and entertainment"
+      },
+      {
+        "title": "Collider",
+        "url": "https://collider.com/feed/",
+        "description": "Movies, TV and streaming news"
+      }
+    ]
+  }
+]

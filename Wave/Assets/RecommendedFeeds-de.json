@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Technologie",
+    "icon": "laptopcomputer",
+    "gradientColors": [
+      "blue",
+      "cyan"
+    ],
+    "feeds": [
+      {
+        "title": "heise online",
+        "url": "https://www.heise.de/rss/heise-atom.xml",
+        "description": "IT-Nachrichten, Hintergründe und Tests"
+      },
+      {
+        "title": "Golem.de",
+        "url": "https://rss.golem.de/rss.php?feed=RSS2.0",
+        "description": "IT-News für Profis"
+      },
+      {
+        "title": "t3n",
+        "url": "https://t3n.de/rss.xml",
+        "description": "Digitale Wirtschaft, Arbeit und Zukunft"
+      },
+      {
+        "title": "netzpolitik.org",
+        "url": "https://netzpolitik.org/feed/",
+        "description": "Digitale Freiheitsrechte und Netzpolitik"
+      },
+      {
+        "title": "Caschys Blog",
+        "url": "https://stadt-bremerhaven.de/feed/",
+        "description": "Software, Gadgets und Apps im Alltag"
+      },
+      {
+        "title": "iFun",
+        "url": "https://www.ifun.de/feed",
+        "description": "Apple, Smart Home und Technik"
+      },
+      {
+        "title": "ComputerBase",
+        "url": "https://www.computerbase.de/rss/news.xml",
+        "description": "Hardware, PC und Gaming-Technik"
+      },
+      {
+        "title": "WinFuture",
+        "url": "https://static.winfuture.de/feeds/WinFuture-News-rss2.0.xml",
+        "description": "Windows, Software und Mobilgeräte"
+      },
+      {
+        "title": "mobiFlip",
+        "url": "https://www.mobiflip.de/feed/",
+        "description": "Smartphones, Elektroautos und Tarife"
+      },
+      {
+        "title": "DER STANDARD Web",
+        "url": "https://www.derstandard.at/rss/web",
+        "description": "Netz und Technik aus Österreich"
+      }
+    ]
+  },
+  {
+    "name": "Nachrichten",
+    "icon": "newspaper.fill",
+    "gradientColors": [
+      "red",
+      "orange"
+    ],
+    "feeds": [
+      {
+        "title": "tagesschau",
+        "url": "https://www.tagesschau.de/index~rss2.xml",
+        "description": "Die Nachrichten der ARD"
+      },
+      {
+        "title": "ZDFheute",
+        "url": "https://www.zdf.de/rss/zdf/nachrichten",
+        "description": "Aktuelles aus dem ZDF"
+      },
+      {
+        "title": "Deutschlandfunk",
+        "url": "https://www.deutschlandfunk.de/nachrichten-100.rss",
+        "description": "Nachrichten und Hintergründe"
+      },
+      {
+        "title": "taz",
+        "url": "https://taz.de/!p4608;rss/",
+        "description": "Die Tageszeitung aus Berlin"
+      },
+      {
+        "title": "n-tv",
+        "url": "https://www.n-tv.de/rss",
+        "description": "Nachrichten rund um die Uhr"
+      },
+      {
+        "title": "Deutsche Welle",
+        "url": "https://rss.dw.com/rdf/rss-de-all",
+        "description": "Deutschland und die Welt"
+      },
+      {
+        "title": "Euronews",
+        "url": "https://de.euronews.com/rss",
+        "description": "Nachrichten aus europäischer Sicht"
+      },
+      {
+        "title": "t-online",
+        "url": "https://www.t-online.de/nachrichten/feed.rss",
+        "description": "Aktuelles aus Deutschland und der Welt"
+      },
+      {
+        "title": "DER STANDARD",
+        "url": "https://www.derstandard.at/rss",
+        "description": "Nachrichten aus Österreich"
+      },
+      {
+        "title": "SRF News",
+        "url": "https://www.srf.ch/news/bnf/rss/1646",
+        "description": "Nachrichten aus der Schweiz"
+      }
+    ]
+  },
+  {
+    "name": "Wissenschaft",
+    "icon": "atom",
+    "gradientColors": [
+      "green",
+      "mint"
+    ],
+    "feeds": [
+      {
+        "title": "Spektrum.de",
+        "url": "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406",
+        "description": "Forschung verständlich erklärt"
+      },
+      {
+        "title": "scinexx",
+        "url": "https://www.scinexx.de/feed/",
+        "description": "Das Wissensmagazin"
+      },
+      {
+        "title": "Quarks",
+        "url": "https://www.quarks.de/feed/",
+        "description": "Wissenschaft für den Alltag"
+      },
+      {
+        "title": "SciLogs",
+        "url": "https://scilogs.spektrum.de/feed/",
+        "description": "Forschende bloggen über ihr Fach"
+      },
+      {
+        "title": "tagesschau Wissen",
+        "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
+        "description": "Forschung, Klima und Gesundheit"
+      },
+      {
+        "title": "MDR Wissen",
+        "url": "https://www.mdr.de/wissen/index-rss.xml",
+        "description": "Forschung und Wissen vom MDR"
+      },
+      {
+        "title": "Deutschlandfunk Forschung aktuell",
+        "url": "https://www.deutschlandfunk.de/forschung-aktuell-100.rss",
+        "description": "Neues aus Wissenschaft und Technik"
+      },
+      {
+        "title": "Raumfahrer.net",
+        "url": "https://www.raumfahrer.net/feed/",
+        "description": "Raumfahrt und Astronomie"
+      },
+      {
+        "title": "science.ORF.at",
+        "url": "https://rss.orf.at/science.xml",
+        "description": "Wissenschaft aus dem ORF"
+      },
+      {
+        "title": "SRF Wissen",
+        "url": "https://www.srf.ch/wissen/bnf/rss/630",
+        "description": "Wissen aus der Schweiz"
+      }
+    ]
+  },
+  {
+    "name": "Sport",
+    "icon": "sportscourt.fill",
+    "gradientColors": [
+      "orange",
+      "yellow"
+    ],
+    "feeds": [
+      {
+        "title": "kicker",
+        "url": "https://newsfeed.kicker.de/news/aktuell",
+        "description": "Fußball und mehr"
+      },
+      {
+        "title": "sportschau",
+        "url": "https://www.sportschau.de/index~rss2.xml",
+        "description": "Sport in der ARD"
+      },
+      {
+        "title": "FAZ Sport",
+        "url": "https://www.faz.net/rss/aktuell/sport/",
+        "description": "Sportnachrichten der F.A.Z."
+      },
+      {
+        "title": "transfermarkt",
+        "url": "https://www.transfermarkt.de/rss/news",
+        "description": "Transfers, Gerüchte und Marktwerte"
+      },
+      {
+        "title": "11FREUNDE",
+        "url": "https://www.11freunde.de/feed",
+        "description": "Magazin für Fußballkultur"
+      },
+      {
+        "title": "Formel1.de",
+        "url": "https://www.formel1.de/rss/news/feed.xml",
+        "description": "Alles zur Formel 1"
+      },
+      {
+        "title": "radsport-news",
+        "url": "https://www.radsport-news.com/rss.xml",
+        "description": "Radsport von Tour bis Bahn"
+      },
+      {
+        "title": "n-tv Sport",
+        "url": "https://www.n-tv.de/sport/rss",
+        "description": "Sportnachrichten rund um die Uhr"
+      },
+      {
+        "title": "sport.ORF.at",
+        "url": "https://rss.orf.at/sport.xml",
+        "description": "Sport aus Österreich"
+      },
+      {
+        "title": "SRF Sport",
+        "url": "https://www.srf.ch/sport/bnf/rss/718",
+        "description": "Sport aus der Schweiz"
+      }
+    ]
+  },
+  {
+    "name": "Unterhaltung",
+    "icon": "film.fill",
+    "gradientColors": [
+      "indigo",
+      "purple"
+    ],
+    "feeds": [
+      {
+        "title": "Moviepilot",
+        "url": "https://www.moviepilot.de/news.rss",
+        "description": "Filme, Serien und Streaming"
+      },
+      {
+        "title": "epd Film",
+        "url": "https://www.epd-film.de/rss.xml",
+        "description": "Filmkritik und Kino"
+      },
+      {
+        "title": "Serienjunkies",
+        "url": "https://www.serienjunkies.de/rss/news.xml",
+        "description": "Alles über Serien"
+      },
+      {
+        "title": "DWDL.de",
+        "url": "https://www.dwdl.de/rss/allethemen.xml",
+        "description": "Das Medienmagazin"
+      },
+      {
+        "title": "Rolling Stone",
+        "url": "https://www.rollingstone.de/feed/",
+        "description": "Musik, Film und Popkultur"
+      },
+      {
+        "title": "Musikexpress",
+        "url": "https://www.musikexpress.de/feed/",
+        "description": "Musik und Popkultur"
+      },
+      {
+        "title": "laut.de",
+        "url": "https://www.laut.de/_feeds/news.rdf",
+        "description": "Musiknachrichten und Kritiken"
+      },
+      {
+        "title": "GameStar",
+        "url": "https://www.gamestar.de/news/rss/news.rss",
+        "description": "PC-Spiele: News und Tests"
+      },
+      {
+        "title": "Eurogamer.de",
+        "url": "https://www.eurogamer.de/feed",
+        "description": "Videospiele für alle Plattformen"
+      },
+      {
+        "title": "Der Postillon",
+        "url": "https://www.der-postillon.com/feeds/posts/default",
+        "description": "Satire-Nachrichten seit 1845"
+      }
+    ]
+  }
+]

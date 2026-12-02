@@ -1,0 +1,30 @@
+Wave
+Copyright (C) 2026 Biggie239
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See the file LICENSE.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+Additional term under section 7(e) of the GNU GPL v3, applying to all files in
+this repository: This license does not grant any rights under trademark law
+for use of the name "Wave" or of the Wave app icon as a trademark, logo or
+trade name, for example to name or identify a modified version. Copyright in
+all files, including the app icon artwork in
+Wave/Assets.xcassets/AppIcon.appiconset, is licensed under the GNU GPL v3 like
+the rest of the source code.
+
+Third-party components keep their own licenses. The Swift packages are
+resolved through Swift Package Manager and are not included in this
+repository:
+- FeedKit, Copyright (c) 2016 - 2025 Nuno Dias, MIT License
+- SwiftSoup, Copyright (c) 2009-2025 Jonathan Hedley, Copyright (c) 2016-2025
+  Nabil Chatbi (Swift port), MIT License
+The test target includes, in WaveTests/Vendor/MozillaReadability:
+- Readability.js, Copyright (c) 2010 Arc90 Inc, Apache License 2.0 (LICENSE
+  in that folder)
+- JSDOMParser.js, Mozilla Public License 2.0 (see the file header)

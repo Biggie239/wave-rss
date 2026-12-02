@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+*.swp
+
+# Xcode build / derived data
+DerivedData/
+build/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+
+# Per-developer Xcode UI state
+*.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved.local
+
+# Secrets & credentials — never commit
+*.p8
+*.pem
+*.key
+*.cer
+*.mobileprovision
+GoogleService-Info.plist
+.env
+.env.*

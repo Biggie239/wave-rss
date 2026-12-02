@@ -1,0 +1,92 @@
+{
+  "fixtures" : [
+    {
+      "max" : 3,
+      "name" : "9to5Mac Preferred Source Footer",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "9to5Mac Apple Glasses Premium Materials",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "9to5Mac Belkin Hands-on Footer",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "9to5Mac Apple at Work Sponsor Block",
+      "score" : 2
+    },
+    {
+      "max" : 3,
+      "name" : "9to5Mac OpenAI Security Footer",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "9to5Google Preferred Source Footer",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "The Verge Switch 2 Deal Footer",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "The Verge Stepback Newsletter",
+      "score" : 2
+    },
+    {
+      "max" : 3,
+      "name" : "The Verge Follow Block",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "TechCrunch Mobility Newsletter Chrome",
+      "score" : 2
+    },
+    {
+      "max" : 3,
+      "name" : "TechCrunch AI Terms Glossary",
+      "score" : 2
+    },
+    {
+      "max" : 3,
+      "name" : "TechCrunch Artemis Watch Chrome",
+      "score" : 2
+    },
+    {
+      "max" : 3,
+      "name" : "Basic Thinking Promo Table",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "Ars Technica Soccer Betting",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "Engadget OpenAI Legal Ambush Footer",
+      "score" : 3
+    },
+    {
+      "max" : 3,
+      "name" : "Appgefahren Affiliate Footer",
+      "score" : 2
+    },
+    {
+      "max" : 3,
+      "name" : "Spiegel Share Chrome",
+      "score" : 2
+    }
+  ],
+  "maxScore" : 51,
+  "totalScore" : 44,
+  "version" : 1
+}

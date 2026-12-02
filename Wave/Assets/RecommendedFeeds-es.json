@@ -1,0 +1,302 @@
+[
+  {
+    "name": "Technologie",
+    "icon": "laptopcomputer",
+    "gradientColors": [
+      "blue",
+      "cyan"
+    ],
+    "feeds": [
+      {
+        "title": "Xataka",
+        "url": "https://www.xataka.com/feedburner.xml",
+        "description": "Tecnología, ciencia y cultura digital"
+      },
+      {
+        "title": "Applesfera",
+        "url": "https://www.applesfera.com/feedburner.xml",
+        "description": "Todo sobre Apple"
+      },
+      {
+        "title": "Hipertextual",
+        "url": "https://hipertextual.com/feed",
+        "description": "Tecnología, ciencia y cultura"
+      },
+      {
+        "title": "Microsiervos",
+        "url": "https://www.microsiervos.com/index.xml",
+        "description": "Tecnología, ciencia e internet con curiosidad"
+      },
+      {
+        "title": "MuyComputer",
+        "url": "https://www.muycomputer.com/feed/",
+        "description": "Actualidad tecnológica e informática"
+      },
+      {
+        "title": "El Chapuzas Informático",
+        "url": "https://elchapuzasinformatico.com/feed/",
+        "description": "Hardware y componentes de PC"
+      },
+      {
+        "title": "Computer Hoy",
+        "url": "https://computerhoy.20minutos.es/rss",
+        "description": "Tecnología práctica para el día a día"
+      },
+      {
+        "title": "ADSLZone",
+        "url": "https://www.adslzone.net/feed/",
+        "description": "Internet, operadoras y redes"
+      },
+      {
+        "title": "Genbeta",
+        "url": "https://www.genbeta.com/feedburner.xml",
+        "description": "Software, apps e internet"
+      },
+      {
+        "title": "ENTER.CO",
+        "url": "https://www.enter.co/feed/",
+        "description": "Tecnología y cultura digital desde Colombia"
+      }
+    ]
+  },
+  {
+    "name": "Nachrichten",
+    "icon": "newspaper.fill",
+    "gradientColors": [
+      "red",
+      "orange"
+    ],
+    "feeds": [
+      {
+        "title": "20minutos",
+        "url": "https://www.20minutos.es/rss/",
+        "description": "Última hora de España y el mundo"
+      },
+      {
+        "title": "elDiario.es",
+        "url": "https://www.eldiario.es/rss/",
+        "description": "Periodismo independiente"
+      },
+      {
+        "title": "El Confidencial",
+        "url": "https://rss.elconfidencial.com/espana/",
+        "description": "Actualidad política y económica"
+      },
+      {
+        "title": "Europa Press",
+        "url": "https://www.europapress.es/rss/rss.aspx",
+        "description": "Agencia de noticias"
+      },
+      {
+        "title": "El País",
+        "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+        "description": "Noticias de España y el mundo"
+      },
+      {
+        "title": "Newtral",
+        "url": "https://www.newtral.es/feed/",
+        "description": "Verificación de datos y política"
+      },
+      {
+        "title": "BBC News Mundo",
+        "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+        "description": "El mundo contado por la BBC"
+      },
+      {
+        "title": "DW Español",
+        "url": "https://rss.dw.com/rdf/rss-sp-all",
+        "description": "Alemania y el mundo"
+      },
+      {
+        "title": "Infobae",
+        "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
+        "description": "Noticias de Argentina y América"
+      },
+      {
+        "title": "El Universal",
+        "url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
+        "description": "Noticias de México"
+      }
+    ]
+  },
+  {
+    "name": "Wissenschaft",
+    "icon": "atom",
+    "gradientColors": [
+      "green",
+      "mint"
+    ],
+    "feeds": [
+      {
+        "title": "Muy Interesante",
+        "url": "https://www.muyinteresante.com/feed",
+        "description": "Ciencia y curiosidades"
+      },
+      {
+        "title": "National Geographic España",
+        "url": "https://www.nationalgeographic.com.es/feeds/rss.xml",
+        "description": "Naturaleza, ciencia e historia"
+      },
+      {
+        "title": "Naukas",
+        "url": "https://naukas.com/feed/",
+        "description": "Ciencia, escepticismo y humor"
+      },
+      {
+        "title": "Xataka Ciencia",
+        "url": "https://www.xatakaciencia.com/feedburner.xml",
+        "description": "Divulgación científica"
+      },
+      {
+        "title": "Eureka",
+        "url": "https://danielmarin.naukas.com/feed/",
+        "description": "Astronáutica y exploración espacial"
+      },
+      {
+        "title": "Cuaderno de Cultura Científica",
+        "url": "https://culturacientifica.com/feed/",
+        "description": "Divulgación de la Universidad del País Vasco"
+      },
+      {
+        "title": "La Ciencia de la Mula Francis",
+        "url": "https://francis.naukas.com/feed/",
+        "description": "Física y ciencia al detalle"
+      },
+      {
+        "title": "The Conversation",
+        "url": "https://theconversation.com/es/articles.atom",
+        "description": "Análisis escritos por investigadores"
+      },
+      {
+        "title": "NASA en español",
+        "url": "https://www.nasa.gov/es/feed/",
+        "description": "Noticias de la agencia espacial"
+      },
+      {
+        "title": "DW Ciencia",
+        "url": "https://rss.dw.com/rdf/rss-sp-cyt",
+        "description": "Ciencia y tecnología"
+      }
+    ]
+  },
+  {
+    "name": "Sport",
+    "icon": "sportscourt.fill",
+    "gradientColors": [
+      "orange",
+      "yellow"
+    ],
+    "feeds": [
+      {
+        "title": "MARCA",
+        "url": "https://e00-marca.uecdn.es/rss/portada.xml",
+        "description": "Fútbol y actualidad deportiva"
+      },
+      {
+        "title": "Mundo Deportivo",
+        "url": "https://www.mundodeportivo.com/rss/home.xml",
+        "description": "Deporte desde Barcelona"
+      },
+      {
+        "title": "SPORT",
+        "url": "https://www.sport.es/es/rss/last-news/news.xml",
+        "description": "Fútbol, Barça y más deporte"
+      },
+      {
+        "title": "20minutos Deportes",
+        "url": "https://www.20minutos.es/rss/deportes/",
+        "description": "Resultados y noticias deportivas"
+      },
+      {
+        "title": "Europa Press Deportes",
+        "url": "https://www.europapress.es/rss/rss.aspx?ch=00067",
+        "description": "Última hora del deporte"
+      },
+      {
+        "title": "Motorsport.com",
+        "url": "https://es.motorsport.com/rss/all/news/",
+        "description": "Fórmula 1, MotoGP y motor"
+      },
+      {
+        "title": "Ciclo21",
+        "url": "https://www.ciclo21.com/feed/",
+        "description": "Ciclismo profesional"
+      },
+      {
+        "title": "Gigantes del Basket",
+        "url": "https://www.gigantes.com/feed/",
+        "description": "Baloncesto: ACB, NBA y Euroliga"
+      },
+      {
+        "title": "ESPN Deportes",
+        "url": "https://espndeportes.espn.com/espn/rss/news",
+        "description": "Deporte de América y el mundo"
+      },
+      {
+        "title": "Olé",
+        "url": "https://www.ole.com.ar/rss/ultimas-noticias/",
+        "description": "Fútbol y deporte desde Argentina"
+      }
+    ]
+  },
+  {
+    "name": "Unterhaltung",
+    "icon": "film.fill",
+    "gradientColors": [
+      "indigo",
+      "purple"
+    ],
+    "feeds": [
+      {
+        "title": "Espinof",
+        "url": "https://www.espinof.com/feedburner.xml",
+        "description": "Cine y series"
+      },
+      {
+        "title": "Fotogramas",
+        "url": "https://www.fotogramas.es/rss/all.xml/",
+        "description": "Revista de cine"
+      },
+      {
+        "title": "FormulaTV",
+        "url": "https://www.formulatv.com/xml/formulatv.xml",
+        "description": "Televisión y audiencias"
+      },
+      {
+        "title": "Jenesaispop",
+        "url": "https://jenesaispop.com/feed/",
+        "description": "Música pop e independiente"
+      },
+      {
+        "title": "Mondo Sonoro",
+        "url": "https://www.mondosonoro.com/feed/",
+        "description": "Música y conciertos"
+      },
+      {
+        "title": "Indie Hoy",
+        "url": "https://indiehoy.com/feed/",
+        "description": "Música, cine y cultura"
+      },
+      {
+        "title": "Vandal",
+        "url": "https://vandal.elespanol.com/xml.cgi",
+        "description": "Videojuegos: noticias y análisis"
+      },
+      {
+        "title": "3DJuegos",
+        "url": "https://www.3djuegos.com/feedburner.xml",
+        "description": "Videojuegos para todas las plataformas"
+      },
+      {
+        "title": "HobbyConsolas",
+        "url": "https://www.hobbyconsolas.com/rss",
+        "description": "Videojuegos, cine y series"
+      },
+      {
+        "title": "El Mundo Today",
+        "url": "https://www.elmundotoday.com/feed/",
+        "description": "Noticias satíricas"
+      }
+    ]
+  }
+]

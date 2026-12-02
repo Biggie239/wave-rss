@@ -1,0 +1,3 @@
+This tree is the public source mirror of Wave. The marker tells the test target that the
+real-world article fixtures from third-party feeds are intentionally missing, so the tests
+that need them are skipped.

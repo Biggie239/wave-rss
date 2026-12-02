@@ -1,0 +1,33 @@
+{
+  "$comment": "Bundled paywall classification used by PaywallDetector. Domains in 'hard' deny non-subscribers entirely (FT/WSJ-style); 'metered' lets a quota of articles through (NYT/Guardian-style); 'sometimes' depends on the publisher within the platform (most Substacks/Mediums are free, some are subscriber-only — leave to per-article detection). Sub-domain matches via suffix (e.g. www.nytimes.com matches nytimes.com). Update this file when a publisher's policy materially changes; bump WAVE_READER_VERSION reminders in CHANGELOG when doing so.",
+  "hard": [
+    "ft.com",
+    "wsj.com",
+    "bloomberg.com",
+    "economist.com",
+    "stratechery.com",
+    "theinformation.com",
+    "nikkei.com",
+    "barrons.com"
+  ],
+  "metered": [
+    "nytimes.com",
+    "washingtonpost.com",
+    "wired.com",
+    "theatlantic.com",
+    "newyorker.com",
+    "theguardian.com",
+    "spiegel.de",
+    "zeit.de",
+    "nzz.ch",
+    "sz.de",
+    "faz.net",
+    "handelsblatt.com",
+    "tagesspiegel.de"
+  ],
+  "sometimes": [
+    "medium.com",
+    "substack.com",
+    "ghost.io"
+  ]
+}
