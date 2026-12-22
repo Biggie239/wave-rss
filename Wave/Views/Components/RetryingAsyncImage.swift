@@ -161,6 +161,29 @@ extension RetryingAsyncImage where Placeholder == EmptyView {
     }
 }
 
+// MARK: - Cropped Fill Image
+
+/// Fills whatever frame it is given by cropping `image`, never by stretching it.
+///
+/// `aspectRatio(16/9, contentMode: .fill)` on a resizable image forces the
+/// image itself to 16:9 and distorts every other format. Here the frame comes
+/// from the container, so a very wide image cannot widen the layout either.
+struct CroppedFillImage: View {
+    let image: Image
+
+    var body: some View {
+        Color.clear
+            .overlay {
+                image
+                    .resizable()
+                    .scaledToFill()
+                    .allowsHitTesting(false)
+            }
+            .clipped()
+            .contentShape(Rectangle())
+    }
+}
+
 // MARK: - Article Image View
 
 struct ArticleImageView: View {

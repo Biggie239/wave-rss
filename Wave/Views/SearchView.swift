@@ -216,12 +216,14 @@ struct SearchView: View {
                                     .articleSwipeActions(article: result.article, feedManager: feedManager)
                                 }
                             }
+                            .accessibilityIdentifier("search.resultsList")
                             .padding(.horizontal, DesignTokens.Spacing.lg)
                         }
                         .padding(.bottom, DesignTokens.Spacing.xxxxl * 2)
                     }
                 }
             }
+            .accessibilityIdentifier("search.root")
             .scrollDismissesKeyboard(.interactively)
         }
         .navigationTitle("Suche")

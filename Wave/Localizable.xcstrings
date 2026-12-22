@@ -4,6 +4,28 @@
     "" : {
       "shouldTranslate" : false
     },
+    "„Nur lokal zurücksetzen“ entfernt alle Daten auf diesem Gerät — inklusive Feeds und Ordner. Deine iCloud-Kopie bleibt erhalten und wird nach erneutem Apple-Login und Neustart wieder geladen.\n\n„Alles inkl. iCloud löschen“ entfernt zusätzlich die Feeds und Ordner in iCloud — diese Änderung wird auf alle deine Apple-Geräte mit Wave übertragen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "“Reset locally only” removes all data on this device — including feeds and folders. Your iCloud copy is kept and will be reloaded after you link with Apple again and restart the app.\n\n“Delete everything incl. iCloud” additionally removes the feeds and folders in iCloud — this change is propagated via iCloud to all your Apple devices running Wave."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "«Restablecer solo localmente» elimina todos los datos en este dispositivo, incluidos feeds y carpetas. Tu copia en iCloud se conserva y se volverá a cargar tras iniciar sesión de nuevo con Apple y reiniciar la app.\n\n«Eliminar todo incl. iCloud» elimina además los feeds y carpetas en iCloud; este cambio se propaga vía iCloud a todos tus dispositivos Apple con Wave."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« Réinitialiser localement uniquement » supprime toutes les données sur cet appareil — flux et dossiers inclus. Ta copie iCloud est conservée et sera rechargée après une nouvelle connexion avec Apple et un redémarrage.\n\n« Tout supprimer, iCloud compris » supprime en plus les flux et dossiers dans iCloud — cette modification est propagée via iCloud à tous tes appareils Apple avec Wave."
+          }
+        }
+      }
+    },
     "%@" : {
       "shouldTranslate" : false
     },
@@ -914,6 +936,29 @@
         }
       }
     },
+    "%lld min" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld min"
+          }
+        }
+      }
+    },
     "%lld Min." : {
       "localizations" : {
         "en" : {
@@ -954,29 +999,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld pour cent lus"
-          }
-        }
-      }
-    },
-    "%lld min" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld min"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld min"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld min"
           }
         }
       }
@@ -1130,28 +1152,6 @@
         }
       }
     },
-    "%lld%% gelesen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%% read"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%% leído"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld%% lu"
-          }
-        }
-      }
-    },
     "%lld/%lld Feeds aktualisiert" : {
       "localizations" : {
         "de" : {
@@ -1292,6 +1292,138 @@
         }
       }
     },
+    "%lld%% gelesen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% read"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% leído"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%% lu"
+          }
+        }
+      }
+    },
+    "${article} als gelesen markieren" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mark ${article} as read"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marcar ${article} como leído"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marquer ${article} comme lu"
+          }
+        }
+      }
+    },
+    "${article} für später speichern" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Save ${article} for later"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Guardar ${article} para leer después"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enregistrer ${article} pour plus tard"
+          }
+        }
+      }
+    },
+    "${article} übersetzen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Translate ${article}"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Traducir ${article}"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Traduire ${article}"
+          }
+        }
+      }
+    },
+    "${article} zusammenfassen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Summarize ${article}"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Resumir ${article}"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Résumer ${article}"
+          }
+        }
+      }
+    },
+    "${limit} ungelesene Artikel zeigen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Show ${limit} unread articles"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mostrar ${limit} artículos no leídos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Afficher ${limit} articles non lus"
+          }
+        }
+      }
+    },
     "0" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -1337,6 +1469,50 @@
         }
       }
     },
+    "abhaken" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "check off"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "marcar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "cocher"
+          }
+        }
+      }
+    },
+    "abonnieren" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "subscribe"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "suscribirse"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "s’abonner"
+          }
+        }
+      }
+    },
     "Abonnieren" : {
       "localizations" : {
         "en" : {
@@ -1377,6 +1553,51 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Échec de l’abonnement"
+          }
+        }
+      }
+    },
+    "Abonniert in Wave einen RSS- oder Atom-Feed über seine Internetadresse. Ist er schon abonniert, bleibt es bei einem Abo. Ob die Adresse ein gültiger Feed ist, zeigt sich erst beim nächsten Aktualisieren; dann erscheinen auch seine Artikel." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Subscribes to an RSS or Atom feed in Wave using its web address. If the feed is already subscribed, it stays a single subscription. Whether the address is a valid feed only becomes clear at the next refresh; its articles appear then, too."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Añade una suscripción a un feed RSS o Atom en Wave mediante su dirección web. Si ya está suscrito, se mantiene una sola suscripción. Si la dirección es un feed válido, solo se comprobará en la próxima actualización; entonces aparecerán también sus artículos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajoute un abonnement à un flux RSS ou Atom dans Wave à partir de son URL. Si le flux est déjà abonné, il n’y a toujours qu’un seul abonnement. La validité de l’adresse comme flux ne se vérifie qu’à la prochaine actualisation ; ses articles apparaissent alors aussi."
+          }
+        }
+      }
+    },
+    "Abonniert in Wave einen RSS- oder Atom-Feed über seine Internetadresse. Neue Artikel erscheinen nach der nächsten Aktualisierung." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Subscribes to an RSS or Atom feed in Wave using its web address. New articles appear after the next refresh."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Suscribe un feed RSS o Atom en Wave mediante su dirección web. Los artículos nuevos aparecen tras la próxima actualización."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajoute un abonnement à un flux RSS ou Atom dans Wave à partir de son URL. Les nouveaux articles apparaissent après la prochaine actualisation."
           }
         }
       }
@@ -1623,228 +1844,6 @@
         }
       }
     },
-    "Alle App-Daten werden lokal auf deinem Gerät gespeichert und optional über iCloud synchronisiert:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "All app data is stored locally on your device and optionally synced via iCloud:"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los datos de la app se almacenan localmente en tu dispositivo y opcionalmente se sincronizan con iCloud:"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toutes les données de l’app sont stockées localement sur votre appareil et synchronisées en option via iCloud :"
-          }
-        }
-      }
-    },
-    "Alle Artikel aus diesem Ordner anzeigen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show all articles from this folder"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostrar todos los artículos de esta carpeta"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Afficher tous les articles de ce dossier"
-          }
-        }
-      }
-    },
-    "Alle Daten löschen & zurücksetzen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete all data & reset"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eliminar todos los datos y restablecer"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Supprimer toutes les données et réinitialiser"
-          }
-        }
-      }
-    },
-    "Alle Daten wurden entfernt." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "All data has been removed."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los datos han sido eliminados."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toutes les données ont été supprimées."
-          }
-        }
-      }
-    },
-    "Alle Daten zurücksetzen?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reset all data?"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¿Restablecer todos los datos?"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réinitialiser toutes les données ?"
-          }
-        }
-      }
-    },
-    "Alle Downloads entfernen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remove all downloads"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eliminar todas las descargas"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Supprimer tous les téléchargements"
-          }
-        }
-      }
-    },
-    "Alle Downloads löschen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete all downloads"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eliminar todas las descargas"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Supprimer tous les téléchargements"
-          }
-        }
-      }
-    },
-    "Alle Favoriten entfernen" : {
-      "comment" : "A menu item that deletes all starred articles.",
-      "isCommentAutoGenerated" : true,
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remove all favorites"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eliminar todos los favoritos"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Supprimer tous les favoris"
-          }
-        }
-      }
-    },
-    "Alle Feeds" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "All Feeds"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los feeds"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tous les flux"
-          }
-        }
-      }
-    },
-    "Alle Feeds aktualisiert" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "All feeds updated"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los feeds actualizados"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tous les flux mis à jour"
-          }
-        }
-      }
-    },
     "Alle aktivieren" : {
       "localizations" : {
         "en" : {
@@ -1934,6 +1933,50 @@
         }
       }
     },
+    "Alle App-Daten werden lokal auf deinem Gerät gespeichert und optional über iCloud synchronisiert:" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All app data is stored locally on your device and optionally synced via iCloud:"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los datos de la app se almacenan localmente en tu dispositivo y opcionalmente se sincronizan con iCloud:"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les données de l’app sont stockées localement sur votre appareil et synchronisées en option via iCloud :"
+          }
+        }
+      }
+    },
+    "Alle Artikel aus diesem Ordner anzeigen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show all articles from this folder"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostrar todos los artículos de esta carpeta"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher tous les articles de ce dossier"
+          }
+        }
+      }
+    },
     "Alle ausblenden" : {
       "localizations" : {
         "en" : {
@@ -1952,28 +1995,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tout masquer"
-          }
-        }
-      }
-    },
-    "Alle darunter als gelesen markieren" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mark all below as read"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Marcar todos abajo como leídos"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Marquer tous en-dessous comme lus"
           }
         }
       }
@@ -2000,6 +2021,94 @@
         }
       }
     },
+    "Alle darunter als gelesen markieren" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mark all below as read"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marcar todos abajo como leídos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marquer tous en-dessous comme lus"
+          }
+        }
+      }
+    },
+    "Alle Daten löschen & zurücksetzen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete all data & reset"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar todos los datos y restablecer"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer toutes les données et réinitialiser"
+          }
+        }
+      }
+    },
+    "Alle Daten wurden entfernt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All data has been removed."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los datos han sido eliminados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toutes les données ont été supprimées."
+          }
+        }
+      }
+    },
+    "Alle Daten zurücksetzen?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset all data?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Restablecer todos los datos?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser toutes les données ?"
+          }
+        }
+      }
+    },
     "Alle deaktivieren" : {
       "localizations" : {
         "en" : {
@@ -2018,6 +2127,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tout désactiver"
+          }
+        }
+      }
+    },
+    "Alle Downloads entfernen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove all downloads"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar todas las descargas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer tous les téléchargements"
+          }
+        }
+      }
+    },
+    "Alle Downloads löschen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete all downloads"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar todas las descargas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer tous les téléchargements"
           }
         }
       }
@@ -2042,6 +2195,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tout supprimer"
+          }
+        }
+      }
+    },
+    "Alle Favoriten entfernen" : {
+      "comment" : "A menu item that deletes all starred articles.",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remove all favorites"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eliminar todos los favoritos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer tous les favoris"
+          }
+        }
+      }
+    },
+    "Alle Feeds" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All Feeds"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los feeds"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tous les flux"
+          }
+        }
+      }
+    },
+    "Alle Feeds aktualisiert" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All feeds updated"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todos los feeds actualizados"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tous les flux mis à jour"
           }
         }
       }
@@ -2240,6 +2461,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Marquer comme non lu"
+          }
+        }
+      }
+    },
+    "Älteste zuerst" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oldest first"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Más antiguos primero"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus anciens d’abord"
+          }
+        }
+      }
+    },
+    "Änderung nicht gespeichert" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Change Not Saved"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cambio no guardado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Modification non enregistrée"
           }
         }
       }
@@ -2646,6 +2911,28 @@
         }
       }
     },
+    "Artikel öffnen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Open Article"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abrir artículo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ouvrir l’article"
+          }
+        }
+      }
+    },
     "Artikel speichern" : {
       "localizations" : {
         "en" : {
@@ -2664,6 +2951,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Enregistrer l’article"
+          }
+        }
+      }
+    },
+    "Artikel übersetzen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate Article"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traducir artículo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduire l’article"
           }
         }
       }
@@ -2736,46 +3045,46 @@
         }
       }
     },
-    "Artikel öffnen" : {
+    "Artikel-Inhalte laden (ReaderView)" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Open Article"
+            "state" : "translated",
+            "value" : "Loading article content (ReaderView)"
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Abrir artículo"
+            "state" : "translated",
+            "value" : "Cargar contenido de artículos (ReaderView)"
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Ouvrir l’article"
+            "state" : "translated",
+            "value" : "Charger le contenu des articles (ReaderView)"
           }
         }
       }
     },
-    "Artikel übersetzen" : {
+    "Artikel-Link" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Translate Article"
+            "state" : "machine_translated",
+            "value" : "Article Link"
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Traducir artículo"
+            "state" : "machine_translated",
+            "value" : "Enlace del artículo"
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Traduire l’article"
+            "state" : "machine_translated",
+            "value" : "Lien de l’article"
           }
         }
       }
@@ -2824,28 +3133,6 @@
         }
       }
     },
-    "Artikel-Inhalte laden (ReaderView)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Loading article content (ReaderView)"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cargar contenido de artículos (ReaderView)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Charger le contenu des articles (ReaderView)"
-          }
-        }
-      }
-    },
     "Artikel: %lld · Quellen: %lld · Ausgabe von %@" : {
       "localizations" : {
         "de" : {
@@ -2857,7 +3144,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Articles: %1$lld · Sources: %2$lld · Edition from %3$@"
+            "value" : "Articles: %1$lld · Sources: %2$lld · Created at %3$@"
           }
         },
         "es" : {
@@ -2984,8 +3271,7 @@
         }
       }
     },
-    "Aus Später Lesen entfernen" : {
-      "extractionState" : "stale",
+    "Aus Später lesen entfernen" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -3007,7 +3293,8 @@
         }
       }
     },
-    "Aus Später lesen entfernen" : {
+    "Aus Später Lesen entfernen" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -3051,28 +3338,6 @@
         }
       }
     },
-    "Ausgewogene Größe für allgemeines Lesen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Balanced size for general reading"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamaño equilibrado para lectura general"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Taille équilibrée pour la lecture courante"
-          }
-        }
-      }
-    },
     "Ausgewählt" : {
       "localizations" : {
         "en" : {
@@ -3095,6 +3360,50 @@
         }
       }
     },
+    "Ausgewogene Größe für allgemeines Lesen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Balanced size for general reading"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamaño equilibrado para lectura general"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille équilibrée pour la lecture courante"
+          }
+        }
+      }
+    },
+    "Außerdem" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Also"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Además"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Également"
+          }
+        }
+      }
+    },
     "Auto ReaderView" : {
       "localizations" : {
         "en" : {
@@ -3113,29 +3422,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vue de lecture auto"
-          }
-        }
-      }
-    },
-    "Auto-Extraktion Einstellungen" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Auto-extraction settings"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajustes de extracción automática"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Paramètres d’extraction auto"
           }
         }
       }
@@ -3186,6 +3472,29 @@
         }
       }
     },
+    "Auto-Extraktion Einstellungen" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto-extraction settings"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajustes de extracción automática"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paramètres d’extraction auto"
+          }
+        }
+      }
+    },
     "Auto-Extraktion pro Feed aktivieren für vollständige Artikel" : {
       "localizations" : {
         "en" : {
@@ -3204,28 +3513,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Activer l’auto-extraction par flux pour les articles complets"
-          }
-        }
-      }
-    },
-    "Außerdem" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Also"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Además"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Également"
           }
         }
       }
@@ -3538,6 +3825,50 @@
         }
       }
     },
+    "buildingvibes.de" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "buildingvibes.de"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "buildingvibes.de"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "buildingvibes.de"
+          }
+        }
+      }
+    },
+    "buildingvibes.de/wave/support" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "buildingvibes.de/wave/support"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "buildingvibes.de/wave/support"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "buildingvibes.de/wave/support"
+          }
+        }
+      }
+    },
     "Cache-Größe" : {
       "localizations" : {
         "en" : {
@@ -3670,28 +4001,6 @@
         }
       }
     },
-    "Das Ungelesen-Badge wird nicht angezeigt." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The unread badge isn't showing."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La insignia de no leídos no aparece."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le badge de non-lus ne s’affiche pas."
-          }
-        }
-      }
-    },
     "Das ist keine gültige Feed-Adresse. Bitte nutze einen http(s)-Link." : {
       "localizations" : {
         "en" : {
@@ -3710,6 +4019,28 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Ce n’est pas une adresse de flux valide. Veuillez utiliser un lien http(s)."
+          }
+        }
+      }
+    },
+    "Das Ungelesen-Badge wird nicht angezeigt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The unread badge isn't showing."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La insignia de no leídos no aparece."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le badge de non-lus ne s’affiche pas."
           }
         }
       }
@@ -3890,6 +4221,28 @@
         }
       }
     },
+    "Dein aktuelles Profilfoto wird gelöscht." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your current profile photo will be deleted."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tu foto de perfil actual será eliminada."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre photo de profil actuelle sera supprimée."
+          }
+        }
+      }
+    },
     "Dein Name" : {
       "localizations" : {
         "en" : {
@@ -3912,24 +4265,24 @@
         }
       }
     },
-    "Dein aktuelles Profilfoto wird gelöscht." : {
+    "Dein neuester ungelesener Artikel ist %@." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Your current profile photo will be deleted."
+            "state" : "machine_translated",
+            "value" : "Your newest unread article is %@."
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tu foto de perfil actual será eliminada."
+            "state" : "machine_translated",
+            "value" : "El artículo sin leer más reciente es %@."
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Votre photo de profil actuelle sera supprimée."
+            "state" : "machine_translated",
+            "value" : "Votre article non lu le plus récent est %@."
           }
         }
       }
@@ -4155,6 +4508,28 @@
         }
       }
     },
+    "Der schnelle braune Fuchs springt über den faulen Hund. So werden deine Artikel mit den gewählten Einstellungen aussehen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The quick brown fox jumps over the lazy dog. This is how your articles will look with the chosen settings."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El veloz zorro marrón salta sobre el perro perezoso. Así se verán tus artículos con los ajustes elegidos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le renard brun rapide saute par-dessus le chien paresseux. Voici à quoi ressembleront vos articles avec les paramètres choisis."
+          }
+        }
+      }
+    },
     "Der Server hat Probleme. Versuche es später erneut." : {
       "localizations" : {
         "en" : {
@@ -4199,24 +4574,113 @@
         }
       }
     },
-    "Der schnelle braune Fuchs springt über den faulen Hund. So werden deine Artikel mit den gewählten Einstellungen aussehen." : {
+    "Der Wave-Artikel, der als gelesen markiert wird." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "The quick brown fox jumps over the lazy dog. This is how your articles will look with the chosen settings."
+            "state" : "machine_translated",
+            "value" : "The Wave article to mark as read."
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "El veloz zorro marrón salta sobre el perro perezoso. Así se verán tus artículos con los ajustes elegidos."
+            "state" : "machine_translated",
+            "value" : "El artículo de Wave que se marcará como leído."
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Le renard brun rapide saute par-dessus le chien paresseux. Voici à quoi ressembleront vos articles avec les paramètres choisis."
+            "state" : "machine_translated",
+            "value" : "L’article de Wave à marquer comme lu."
+          }
+        }
+      }
+    },
+    "Der Wave-Artikel, der für später gespeichert wird." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The Wave article to save for later."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "El artículo de Wave que se guardará para leer después."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’article de Wave à enregistrer pour plus tard."
+          }
+        }
+      }
+    },
+    "Der Wave-Artikel, der in der Übersetzungsansicht geöffnet wird." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The Wave article to open in the translation view."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "El artículo de Wave que se abrirá en la vista de traducción."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’article de Wave à ouvrir dans la vue de traduction."
+          }
+        }
+      }
+    },
+    "Der Wave-Artikel, der übersetzt angezeigt wird." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The Wave article to show translated."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "El artículo de Wave que se mostrará traducido."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’article de Wave à afficher traduit."
+          }
+        }
+      }
+    },
+    "Der Wave-Artikel, der zusammengefasst wird." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The Wave article to summarize."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "El artículo de Wave que se resumirá."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’article de Wave à résumer."
           }
         }
       }
@@ -4293,6 +4757,28 @@
         }
       }
     },
+    "Die Internetadresse des Feeds, beginnend mit https://." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The web address of the feed, starting with https://."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La dirección web del feed, que empieza por https://."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "L’URL du flux, commençant par https://."
+          }
+        }
+      }
+    },
     "Die URL braucht einen Host (z. B. example.com)." : {
       "localizations" : {
         "en" : {
@@ -4333,6 +4819,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "La connexion n’est pas sécurisée. Le flux pourrait ne pas être disponible."
+          }
+        }
+      }
+    },
+    "Die Wave-Artikel, deren Titel und Link als Text zurückkommen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The Wave articles whose title and link to return as text."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Los artículos de Wave cuyo título y enlace se devolverán como texto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Les articles de Wave dont le titre et le lien sont à renvoyer sous forme de texte."
           }
         }
       }
@@ -4762,6 +5270,7 @@
       }
     },
     "Du hast %lld ungelesene Artikel. Der neueste ist %@." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -4784,6 +5293,7 @@
       }
     },
     "Du hast einen ungelesenen Artikel: %@." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -5270,6 +5780,28 @@
         }
       }
     },
+    "erledigt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "done"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "hecho"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "terminé"
+          }
+        }
+      }
+    },
     "Erneut versuchen" : {
       "localizations" : {
         "en" : {
@@ -5336,28 +5868,6 @@
         }
       }
     },
-    "Erstelle Ordner, um deine Feeds zu organisieren" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Create folders to organize your feeds"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Crea carpetas para organizar tus feeds"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Créez des dossiers pour organiser vos flux"
-          }
-        }
-      }
-    },
     "Erstelle einen Ordner, um deine Feeds zu organisieren" : {
       "localizations" : {
         "en" : {
@@ -5376,6 +5886,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Créez un dossier pour organiser vos flux"
+          }
+        }
+      }
+    },
+    "Erstelle Ordner, um deine Feeds zu organisieren" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create folders to organize your feeds"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea carpetas para organizar tus feeds"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créez des dossiers pour organiser vos flux"
           }
         }
       }
@@ -5536,7 +6068,76 @@
         }
       }
     },
+    "Fasst einen Artikel aus Wave auf dem Gerät in wenigen Sätzen zusammen und gibt die Zusammenfassung als Antwort aus. Wave speichert sie beim Artikel; der Lesestatus ändert sich nicht." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Summarizes an article from Wave on the device in a few sentences and gives the summary as its response. Wave stores the summary with the article; the read status doesn’t change."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Resume en pocas frases un artículo de Wave en el dispositivo y da el resumen como respuesta. Wave lo guarda junto con el artículo; el estado de lectura no cambia."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Résume un article de Wave en quelques phrases, directement sur l’appareil, et donne le résumé en réponse. Wave enregistre le résumé avec l’article ; le statut de lecture ne change pas."
+          }
+        }
+      }
+    },
+    "Fasst einen Artikel aus Wave auf dem Gerät in wenigen Sätzen zusammen und gibt die Zusammenfassung als Text zurück." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Summarizes an article from Wave on the device in a few sentences and returns the summary as text."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Resume en pocas frases un artículo de Wave en el dispositivo y devuelve el resumen como texto."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Résume un article de Wave en quelques phrases, directement sur l’appareil, et renvoie le résumé sous forme de texte."
+          }
+        }
+      }
+    },
+    "Fasst einen Artikel aus Wave auf dem Gerät in wenigen Sätzen zusammen und gibt die Zusammenfassung als Text zurück. Wave speichert sie beim Artikel; der Lesestatus ändert sich nicht." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Summarizes an article from Wave on the device in a few sentences and returns the summary as text. Wave stores the summary with the article; the read status doesn’t change."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Resume en pocas frases un artículo de Wave en el dispositivo y devuelve el resumen como texto. Wave lo guarda junto con el artículo; el estado de lectura no cambia."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Résume un article de Wave en quelques phrases, directement sur l’appareil, et renvoie le résumé sous forme de texte. Wave enregistre le résumé avec l’article ; le statut de lecture ne change pas."
+          }
+        }
+      }
+    },
     "Fasst einen Artikel on-device zusammen." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -5690,6 +6291,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Flux"
+          }
+        }
+      }
+    },
+    "Feed ${url} hinzufügen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Add feed ${url}"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Añadir feed ${url}"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajouter le flux ${url}"
           }
         }
       }
@@ -5911,6 +6534,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Charger les icônes des flux"
+          }
+        }
+      }
+    },
+    "Feed-Name" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Feed Name"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nombre del feed"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nom du flux"
           }
         }
       }
@@ -6341,6 +6986,29 @@
         }
       }
     },
+    "Foto ändern" : {
+      "comment" : "VoiceOver label of the onboarding profile photo button once a photo has been chosen.",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Change photo"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cambiar foto"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Modifier la photo"
+          }
+        }
+      }
+    },
     "Foto entfernen" : {
       "localizations" : {
         "en" : {
@@ -6385,29 +7053,6 @@
         }
       }
     },
-    "Foto ändern" : {
-      "comment" : "VoiceOver label of the onboarding profile photo button once a photo has been chosen.",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Change photo"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Cambiar foto"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Modifier la photo"
-          }
-        }
-      }
-    },
     "Füge Artikel hinzu, um sie später zu lesen.\n\nArtikel werden automatisch entfernt, sobald du sie als gelesen markierst." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -6427,50 +7072,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ajoutez des articles pour les lire plus tard.\n\nLes articles sont supprimés automatiquement dès que vous les marquez comme lus."
-          }
-        }
-      }
-    },
-    "Füge Feeds hinzu, um deinen Start-Tab anzupassen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Add feeds to customize your Home tab"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Añade feeds para personalizar tu pestaña de inicio"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajoutez des flux pour personnaliser votre onglet Accueil"
-          }
-        }
-      }
-    },
-    "Füge Feeds über den Feeds-Tab hinzu" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Add feeds via the Feeds tab"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Añade feeds desde la pestaña Feeds"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajoutez des flux depuis l’onglet Flux"
           }
         }
       }
@@ -6519,7 +7120,52 @@
         }
       }
     },
+    "Füge Feeds hinzu, um deinen Start-Tab anzupassen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add feeds to customize your Home tab"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade feeds para personalizar tu pestaña de inicio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez des flux pour personnaliser votre onglet Accueil"
+          }
+        }
+      }
+    },
+    "Füge Feeds über den Feeds-Tab hinzu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Add feeds via the Feeds tab"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Añade feeds desde la pestaña Feeds"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutez des flux depuis l’onglet Flux"
+          }
+        }
+      }
+    },
     "Fügt einen RSS-Feed per URL hinzu." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -6563,6 +7209,28 @@
         }
       }
     },
+    "Für später gespeichert" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Saved for Later"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Guardado en Leer después"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enregistré pour plus tard"
+          }
+        }
+      }
+    },
     "Für später speichern" : {
       "localizations" : {
         "en" : {
@@ -6581,6 +7249,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Enregistrer pour plus tard"
+          }
+        }
+      }
+    },
+    "Gehe zu Einstellungen → ganz nach unten scrollen → Account löschen. Dadurch werden alle lokalen Daten entfernt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Go to Settings → scroll to the bottom → Delete Account. This removes all local data."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ve a Ajustes → desplázate hasta abajo → Eliminar cuenta. Esto elimina todos los datos locales."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Allez dans Réglages → faites défiler tout en bas → Supprimer le compte. Cela supprime toutes les données locales."
           }
         }
       }
@@ -6647,28 +7337,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Allez dans Réglages → Lecteur pour ajuster la taille de police et les préférences de lecture."
-          }
-        }
-      }
-    },
-    "Gehe zu Einstellungen → ganz nach unten scrollen → Account löschen. Dadurch werden alle lokalen Daten entfernt." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Go to Settings → scroll to the bottom → Delete Account. This removes all local data."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ve a Ajustes → desplázate hasta abajo → Eliminar cuenta. Esto elimina todos los datos locales."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Allez dans Réglages → faites défiler tout en bas → Supprimer le compte. Cela supprime toutes les données locales."
           }
         }
       }
@@ -6829,28 +7497,6 @@
         }
       }
     },
-    "Gib Suchbegriffe ein, um alle deine Artikel zu durchsuchen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Enter search terms to search all your articles."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Escribe términos de búsqueda para buscar en todos tus artículos."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Saisissez des termes de recherche pour rechercher dans tous vos articles."
-          }
-        }
-      }
-    },
     "Gib deinen Namen ein und\nrichte optional dein Foto ein" : {
       "localizations" : {
         "en" : {
@@ -6891,6 +7537,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Entrez l’URL d’un flux RSS ou Atom"
+          }
+        }
+      }
+    },
+    "Gib Suchbegriffe ein, um alle deine Artikel zu durchsuchen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Enter search terms to search all your articles."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Escribe términos de búsqueda para buscar en todos tus artículos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Saisissez des termes de recherche pour rechercher dans tous vos articles."
+          }
+        }
+      }
+    },
+    "Gibt die neuesten ungelesenen Artikel aus Wave zurück, neueste zuerst, mit Titel und Feed." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Returns the latest unread articles from Wave, newest first, with title and feed."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Devuelve los artículos no leídos más recientes de Wave, primero los más nuevos, con título y feed."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renvoie les articles non lus les plus récents de Wave, du plus récent au plus ancien, avec leur titre et leur flux."
+          }
+        }
+      }
+    },
+    "Gibt Titel und Link von Artikeln aus Wave als Text zurück, zum Beispiel für eine Notiz oder eine Nachricht." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Returns the title and link of articles from Wave as text, for example for a note or a message."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Devuelve como texto el título y el enlace de artículos de Wave, por ejemplo, para una nota o un mensaje."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Renvoie le titre et le lien d’articles de Wave sous forme de texte, par exemple pour une note ou un message."
           }
         }
       }
@@ -6962,28 +7674,6 @@
         }
       }
     },
-    "Großzügig" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Spacious"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Amplio"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Spacieux"
-          }
-        }
-      }
-    },
     "Größerer Text für entspanntes Lesen" : {
       "localizations" : {
         "en" : {
@@ -7002,6 +7692,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Texte plus grand pour une lecture détendue"
+          }
+        }
+      }
+    },
+    "Großzügig" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spacious"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amplio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spacieux"
           }
         }
       }
@@ -7138,6 +7850,34 @@
         }
       }
     },
+    "Hier sind deine %lld neuesten ungelesenen Artikel. Der neueste ist %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Hier sind deine %1$lld neuesten ungelesenen Artikel. Der neueste ist %2$@."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Here are your %1$lld newest unread articles. The latest one is %2$@."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Estos son los %lld artículos sin leer más recientes. El más reciente es %@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Voici vos %1$lld articles non lus les plus récents. Le plus récent est %2$@."
+          }
+        }
+      }
+    },
     "Hilfe & FAQ" : {
       "localizations" : {
         "en" : {
@@ -7228,6 +7968,161 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Accueil"
+          }
+        }
+      }
+    },
+    "iCloud" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud"
+          }
+        }
+      }
+    },
+    "iCloud & Synchronisierung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud & Sync"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud y sincronización"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud et synchronisation"
+          }
+        }
+      }
+    },
+    "iCloud ist aktuell nicht verfügbar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud is currently unavailable."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud no está disponible actualmente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud n’est actuellement pas disponible."
+          }
+        }
+      }
+    },
+    "iCloud-Daten werden geladen…" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loading iCloud data…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cargando datos de iCloud…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chargement des données iCloud…"
+          }
+        }
+      }
+    },
+    "iCloud-Löschen braucht einen aktiven Sync-Speicher. Bitte zuerst neu starten oder Apple verknüpfen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "iCloud deletion requires an active sync store. Please restart first or link with Apple."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La eliminación en iCloud requiere un almacén de sincronización activo. Reinicia primero o vincula con Apple."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "La suppression iCloud nécessite un stockage de synchronisation actif. Veuillez d’abord redémarrer ou relier avec Apple."
+          }
+        }
+      }
+    },
+    "iCloud-Synchronisierung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud Sync"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronización iCloud"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisation iCloud"
+          }
+        }
+      }
+    },
+    "iCloud-Synchronisierung (falls aktiviert)" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud sync (if enabled)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronización iCloud (si está activada)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synchronisation iCloud (si activée)"
           }
         }
       }
@@ -7533,6 +8428,50 @@
         }
       }
     },
+    "In den letzten 24 Stunden gibt es keine ungelesenen Artikel." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "There are no unread articles from the last 24 hours."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "No hay artículos sin leer de las últimas 24 horas."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aucun article non lu au cours des dernières 24 heures."
+          }
+        }
+      }
+    },
+    "in meine Sprache" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "into my language"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "a mi idioma"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "dans ma langue"
+          }
+        }
+      }
+    },
     "In Ordner verschieben" : {
       "localizations" : {
         "en" : {
@@ -7573,28 +8512,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ouvrir dans Safari"
-          }
-        }
-      }
-    },
-    "In den letzten 24 Stunden gibt es keine ungelesenen Artikel." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "There are no unread articles from the last 24 hours."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "No hay artículos sin leer de las últimas 24 horas."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Aucun article non lu au cours des dernières 24 heures."
           }
         }
       }
@@ -7645,6 +8562,72 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Initialisation de la synchronisation…"
+          }
+        }
+      }
+    },
+    "iOS Hintergrundaktualisierung ist auf diesem Gerät eingeschränkt." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS Background App Refresh is restricted on this device."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La actualización en segundo plano de iOS está restringida en este dispositivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’actualisation en arrière-plan iOS est restreinte sur cet appareil."
+          }
+        }
+      }
+    },
+    "iOS Hintergrundaktualisierung ist deaktiviert (Einstellungen > Allgemein > Hintergrundaktualisierung)." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS Background App Refresh is disabled (Settings > General > Background App Refresh)."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La actualización en segundo plano de iOS está desactivada (Ajustes > General > Actualización en segundo plano)."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’actualisation en arrière-plan iOS est désactivée (Réglages > Général > Actualiser en arrière-plan)."
+          }
+        }
+      }
+    },
+    "iOS Hintergrundaktualisierung ist derzeit nicht verfügbar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS Background App Refresh is currently unavailable."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La actualización en segundo plano de iOS no está disponible actualmente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’actualisation en arrière-plan iOS n’est actuellement pas disponible."
           }
         }
       }
@@ -7821,28 +8804,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Synchroniser maintenant"
-          }
-        }
-      }
-    },
-    "KI-Zusammenfassung" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "AI Summary"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resumen IA"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Résumé IA"
           }
         }
       }
@@ -8272,6 +9233,28 @@
         }
       }
     },
+    "KI-Zusammenfassung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Summary"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resumen IA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Résumé IA"
+          }
+        }
+      }
+    },
     "Kleiner Text für schnelles Scannen" : {
       "localizations" : {
         "en" : {
@@ -8448,6 +9431,28 @@
         }
       }
     },
+    "Kurzfassung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "short version"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "resumen breve"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "version courte"
+          }
+        }
+      }
+    },
     "Lade Artikel für die Offline-Nutzung herunter" : {
       "comment" : "A description below the \"Downloaded\" filter, explaining that users can download articles for offline reading.",
       "isCommentAutoGenerated" : true,
@@ -8468,6 +9473,73 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Téléchargez des articles pour la lecture hors ligne"
+          }
+        }
+      }
+    },
+    "Lädt herunter..." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Downloading..."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Descargando..."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Téléchargement..."
+          }
+        }
+      }
+    },
+    "Legt einen Artikel aus Wave auf die Liste „Später lesen“. Der Artikel bleibt ungelesen." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adds an article from Wave to the “Read Later” list. The article stays unread."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Añade un artículo de Wave a la lista “Leer después”. El artículo sigue sin leer."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajoute un article de Wave à la liste « Lire plus tard ». L’article reste non lu."
+          }
+        }
+      }
+    },
+    "Legt einen Artikel aus Wave auf die Liste „Später lesen“. Der Lesestatus des Artikels ändert sich dabei nicht." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Adds an article from Wave to the “Read Later” list. The article’s read status doesn’t change."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Añade un artículo de Wave a la lista “Leer después”. El estado de lectura del artículo no cambia."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ajoute un article de Wave à la liste « Lire plus tard ». Le statut de lecture de l’article ne change pas."
           }
         }
       }
@@ -8600,6 +9672,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Progression de lecture (positions de défilement)"
+          }
+        }
+      }
+    },
+    "Leseliste" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "reading list"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "lista de lectura"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "liste de lecture"
           }
         }
       }
@@ -9074,28 +10168,6 @@
         }
       }
     },
-    "Lädt herunter..." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Downloading..."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Descargando..."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Téléchargement..."
-          }
-        }
-      }
-    },
     "Löschen" : {
       "comment" : "A label for a button that deletes an item.",
       "isCommentAutoGenerated" : true,
@@ -9318,6 +10390,7 @@
       }
     },
     "Markiert einen Artikel als gelesen." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -9335,6 +10408,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Marque un article comme lu."
+          }
+        }
+      }
+    },
+    "Markiert einen Artikel in Wave als gelesen. Er zählt danach nicht mehr zu den ungelesenen Artikeln und wird auch von der Liste „Später lesen“ entfernt." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marks an article in Wave as read. It no longer counts as an unread article afterward and is also removed from the “Read Later” list."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marca un artículo de Wave como leído. Después deja de contar entre los artículos no leídos y también se elimina de la lista “Leer después”."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marque un article de Wave comme lu. Il n’est ensuite plus compté parmi les articles non lus et est également retiré de la liste « Lire plus tard »."
+          }
+        }
+      }
+    },
+    "Markiert einen Artikel in Wave als gelesen. Er zählt danach nicht mehr zu den ungelesenen Artikeln." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marks an article in Wave as read. It no longer counts as an unread article afterward."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marca un artículo de Wave como leído. Después deja de contar entre los artículos no leídos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marque un article de Wave comme lu. Il n’est ensuite plus compté parmi les articles non lus."
+          }
+        }
+      }
+    },
+    "Markiert einen Artikel in Wave als gelesen. Er zählt danach nicht mehr zu den ungelesenen Artikeln. War er ungelesen, entfernt Wave ihn dabei auch von der Liste „Später lesen“." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marks an article in Wave as read. It no longer counts as an unread article afterward. If it was unread, Wave also removes it from the “Read Later” list."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marca un artículo de Wave como leído. Después deja de contar entre los artículos no leídos. Si estaba sin leer, Wave también lo elimina de la lista “Leer después”."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Marque un article de Wave comme lu. Il n’est ensuite plus compté parmi les articles non lus. S’il était non lu, Wave le retire aussi de la liste « Lire plus tard »."
           }
         }
       }
@@ -9357,6 +10498,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Connexion..."
+          }
+        }
+      }
+    },
+    "merken" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "bookmark"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "guardar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "enregistrer"
           }
         }
       }
@@ -9505,28 +10668,6 @@
         }
       }
     },
-    "Mit Apple-Verknüpfung synchronisiert Wave Feeds, Ordner sowie Anzeigename und Profilbild über iCloud." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "When linked with Apple, Wave syncs feeds, folders, and your display name and profile photo via iCloud."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Con la vinculación de Apple, Wave sincroniza feeds, carpetas, así como el nombre para mostrar y la foto de perfil a través de iCloud."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avec la liaison Apple, Wave synchronise les flux, les dossiers ainsi que le nom d’affichage et la photo de profil via iCloud."
-          }
-        }
-      }
-    },
     "Mit Apple-Verknüpfung synchronisiert Wave ausschließlich Feeds und Ordner über iCloud." : {
       "extractionState" : "stale",
       "localizations" : {
@@ -9556,6 +10697,28 @@
         }
       }
     },
+    "Mit Apple-Verknüpfung synchronisiert Wave Feeds, Ordner sowie Anzeigename und Profilbild über iCloud." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When linked with Apple, Wave syncs feeds, folders, and your display name and profile photo via iCloud."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Con la vinculación de Apple, Wave sincroniza feeds, carpetas, así como el nombre para mostrar y la foto de perfil a través de iCloud."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avec la liaison Apple, Wave synchronise les flux, les dossiers ainsi que le nom d’affichage et la photo de profil via iCloud."
+          }
+        }
+      }
+    },
     "Mitglied seit %@" : {
       "localizations" : {
         "en" : {
@@ -9574,28 +10737,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Membre depuis %@"
-          }
-        }
-      }
-    },
-    "Muss ich mich anmelden?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Do I need to sign in?"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¿Necesito iniciar sesión?"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dois-je me connecter ?"
           }
         }
       }
@@ -9644,24 +10785,24 @@
         }
       }
     },
-    "Nach Titel" : {
+    "Muss ich mich anmelden?" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "By title"
+            "value" : "Do I need to sign in?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Por título"
+            "value" : "¿Necesito iniciar sesión?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Par titre"
+            "value" : "Dois-je me connecter ?"
           }
         }
       }
@@ -9707,6 +10848,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Balayez à gauche pour supprimer, à droite pour Lire plus tard"
+          }
+        }
+      }
+    },
+    "Nach Titel" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "By title"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Por título"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Par titre"
           }
         }
       }
@@ -10087,24 +11250,24 @@
         }
       }
     },
-    "Nichts Neues" : {
+    "Neuigkeiten" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Nothing New"
+            "value" : "what’s new"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Nada nuevo"
+            "value" : "novedades"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "machine_translated",
-            "value" : "Rien de nouveau"
+            "value" : "actualités"
           }
         }
       }
@@ -10128,6 +11291,50 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Rien d’enregistré"
+          }
+        }
+      }
+    },
+    "Nichts Neues" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nothing New"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nada nuevo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Rien de nouveau"
+          }
+        }
+      }
+    },
+    "noch" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "left"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "restante"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "restant"
           }
         }
       }
@@ -10220,6 +11427,28 @@
         }
       }
     },
+    "Notiz" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "note"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "nota"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "note"
+          }
+        }
+      }
+    },
     "Nur Favoriten" : {
       "localizations" : {
         "en" : {
@@ -10308,78 +11537,6 @@
         }
       }
     },
-    "OK" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
-          }
-        }
-      }
-    },
-    "OPML Import/Export" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OPML Import/Export"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Importar/Exportar OPML"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Import/Export OPML"
-          }
-        }
-      }
-    },
-    "OPML-Datei wählen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose OPML file"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleccionar archivo OPML"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisir un fichier OPML"
-          }
-        }
-      }
-    },
     "Offline - Zeige gespeicherte Inhalte" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -10425,6 +11582,146 @@
         }
       }
     },
+    "Öffnet den Artikel in Wave und zeigt die Übersetzung an." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the article in Wave and shows the translation."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre el artículo en Wave y muestra la traducción."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvre l’article dans Wave et affiche la traduction."
+          }
+        }
+      }
+    },
+    "Öffnet den Artikel in Wave." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opens the article in Wave."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abre el artículo en Wave."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ouvre l’article dans Wave."
+          }
+        }
+      }
+    },
+    "Öffnet einen Artikel in Wave und ruft dort die Übersetzungsansicht des Systems auf. Die App kommt dafür in den Vordergrund. Den übersetzten Text gibt diese Aktion nicht zurück." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opens an article in Wave and brings up the system translation view there. The app comes to the foreground. This action doesn’t return the translated text."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abre un artículo en Wave y muestra allí la vista de traducción del sistema. Para ello, la app pasa al primer plano. Esta acción no devuelve el texto traducido."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ouvre un article dans Wave et y affiche la vue de traduction du système. L’app passe pour cela au premier plan. Cette action ne renvoie pas le texte traduit."
+          }
+        }
+      }
+    },
+    "Öffnet einen Artikel in Wave und zeigt ihn in die Sprache des Geräts übersetzt an. Die App kommt dafür in den Vordergrund." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opens an article in Wave and shows it translated into the device’s language. The app comes to the foreground."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abre un artículo en Wave y lo muestra traducido al idioma del dispositivo. Para ello, la app pasa al primer plano."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ouvre un article dans Wave et l’affiche traduit dans la langue de l’appareil. L’app passe pour cela au premier plan."
+          }
+        }
+      }
+    },
+    "Öffnet GitHub im Browser" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Opens GitHub in the browser."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Abre GitHub en el navegador."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Ouvre GitHub dans le navigateur."
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
     "Open-Source-Lizenzen" : {
       "localizations" : {
         "en" : {
@@ -10443,6 +11740,50 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Licences open source"
+          }
+        }
+      }
+    },
+    "OPML Import/Export" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OPML Import/Export"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importar/Exportar OPML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import/Export OPML"
+          }
+        }
+      }
+    },
+    "OPML-Datei wählen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose OPML file"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seleccionar archivo OPML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir un fichier OPML"
           }
         }
       }
@@ -11086,24 +12427,24 @@
         }
       }
     },
-    "RSS/Atom-Feeds abrufen" : {
+    "Quelle hinzufügen" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fetching RSS/Atom feeds"
+            "state" : "machine_translated",
+            "value" : "add source"
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Obtener feeds RSS/Atom"
+            "state" : "machine_translated",
+            "value" : "añadir fuente"
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Récupérer les flux RSS/Atom"
+            "state" : "machine_translated",
+            "value" : "ajouter un flux"
           }
         }
       }
@@ -11177,6 +12518,50 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Points rouges sur les onglets Accueil et Flux (iPhone)"
+          }
+        }
+      }
+    },
+    "RSS" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "RSS"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "RSS"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "RSS"
+          }
+        }
+      }
+    },
+    "RSS/Atom-Feeds abrufen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fetching RSS/Atom feeds"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obtener feeds RSS/Atom"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Récupérer les flux RSS/Atom"
           }
         }
       }
@@ -11473,28 +12858,6 @@
         }
       }
     },
-    "Sidebar, Artikelliste und Reader nebeneinander." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Sidebar, article list, and reader side by side."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Barra lateral, lista de artículos y lector uno al lado del otro."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Barre latérale, liste d’articles et lecteur côte à côte."
-          }
-        }
-      }
-    },
     "Sidebar-Breite" : {
       "localizations" : {
         "en" : {
@@ -11513,6 +12876,28 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Largeur de la barre latérale"
+          }
+        }
+      }
+    },
+    "Sidebar, Artikelliste und Reader nebeneinander." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Sidebar, article list, and reader side by side."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Barra lateral, lista de artículos y lector uno al lado del otro."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Barre latérale, liste d’articles et lecteur côte à côte."
           }
         }
       }
@@ -11651,6 +13036,97 @@
         }
       }
     },
+    "später lesen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "read later"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "leer después"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "lire plus tard"
+          }
+        }
+      }
+    },
+    "Später lesen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read later"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leer después"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire plus tard"
+          }
+        }
+      }
+    },
+    "Später Lesen" : {
+      "comment" : "A button that adds or removes an article from the \"Read Later\" list.",
+      "extractionState" : "stale",
+      "isCommentAutoGenerated" : true,
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read Later"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leer después"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire plus tard"
+          }
+        }
+      }
+    },
+    "Später lesen ist eine temporäre Warteschlange für Artikel, die du bald lesen möchtest. Favoriten sind dauerhafte Lesezeichen — sie bleiben gespeichert, bis du sie entfernst. Beide sind im Gespeichert-Tab erreichbar." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read later is a temporary queue for articles you want to read soon. Favorites are permanent bookmarks — they stay saved until you remove them. Both are available in the Saved tab."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leer después es una cola temporal para artículos que quieres leer pronto. Los favoritos son marcadores permanentes: permanecen guardados hasta que los elimines. Ambos están en la pestaña Guardados."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire plus tard est une file temporaire pour les articles que vous souhaitez lire bientôt. Les favoris sont des signets permanents — ils restent enregistrés jusqu’à ce que vous les supprimiez. Les deux sont accessibles dans l’onglet Enregistrés."
+          }
+        }
+      }
+    },
     "Speichern" : {
       "localizations" : {
         "en" : {
@@ -11696,6 +13172,7 @@
       }
     },
     "Speichert einen Artikel für später." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -11779,75 +13256,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Changer la langue ?"
-          }
-        }
-      }
-    },
-    "Später Lesen" : {
-      "comment" : "A button that adds or removes an article from the \"Read Later\" list.",
-      "extractionState" : "stale",
-      "isCommentAutoGenerated" : true,
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Read Later"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leer después"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lire plus tard"
-          }
-        }
-      }
-    },
-    "Später lesen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Read later"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leer después"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lire plus tard"
-          }
-        }
-      }
-    },
-    "Später lesen ist eine temporäre Warteschlange für Artikel, die du bald lesen möchtest. Favoriten sind dauerhafte Lesezeichen — sie bleiben gespeichert, bis du sie entfernst. Beide sind im Gespeichert-Tab erreichbar." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Read later is a temporary queue for articles you want to read soon. Favorites are permanent bookmarks — they stay saved until you remove them. Both are available in the Saved tab."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Leer después es una cola temporal para artículos que quieres leer pronto. Los favoritos son marcadores permanentes: permanecen guardados hasta que los elimines. Ambos están en la pestaña Guardados."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lire plus tard est une file temporaire pour les articles que vous souhaitez lire bientôt. Les favoris sont des signets permanents — ils restent enregistrés jusqu’à ce que vous les supprimiez. Les deux sont accessibles dans l’onglet Enregistrés."
           }
         }
       }
@@ -12030,29 +13438,6 @@
         }
       }
     },
-    "Suche schließen" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Close search"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerrar búsqueda"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fermer la recherche"
-          }
-        }
-      }
-    },
     "Suche öffnen" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -12072,6 +13457,29 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ouvrir la recherche"
+          }
+        }
+      }
+    },
+    "Suche schließen" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close search"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar búsqueda"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer la recherche"
           }
         }
       }
@@ -12510,6 +13918,28 @@
         }
       }
     },
+    "teilen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "share"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "compartir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "partager"
+          }
+        }
+      }
+    },
     "Teilen" : {
       "localizations" : {
         "en" : {
@@ -12805,6 +14235,50 @@
         }
       }
     },
+    "Titel und Link abrufen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Get Title and Link"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtener título y enlace"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir le titre et le lien"
+          }
+        }
+      }
+    },
+    "Titel und Link von ${articles} abrufen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Get title and link of ${articles}"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtener título y enlace de ${articles}"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Obtenir le titre et le lien de ${articles}"
+          }
+        }
+      }
+    },
     "Tweet ansehen" : {
       "localizations" : {
         "en" : {
@@ -12823,6 +14297,205 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Voir le tweet"
+          }
+        }
+      }
+    },
+    "Über" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos"
+          }
+        }
+      }
+    },
+    "Über OPML" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "About OPML"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de OPML"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos d’OPML"
+          }
+        }
+      }
+    },
+    "Übernehmen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apply"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aplicar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appliquer"
+          }
+        }
+      }
+    },
+    "Überprüfe deine Internetverbindung und versuche es erneut." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your internet connection and try again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprueba tu conexión a internet e inténtalo de nuevo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vérifiez votre connexion internet et réessayez."
+          }
+        }
+      }
+    },
+    "Übersetzen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Translate"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traducir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduire"
+          }
+        }
+      }
+    },
+    "Übersetzung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "translation"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "traducción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "traduction"
+          }
+        }
+      }
+    },
+    "Übersicht" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overview"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Resumen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu"
+          }
+        }
+      }
+    },
+    "Überspringen, ich füge selbst Feeds hinzu" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skip, I'll add feeds myself"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omitir, añadiré feeds manualmente"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Passer, j’ajouterai des flux moi-même"
+          }
+        }
+      }
+    },
+    "ungelesen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "unread"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "no leídos"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "non lus"
           }
         }
       }
@@ -13159,6 +14832,28 @@
         }
       }
     },
+    "vimeo.com" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vimeo.com"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vimeo.com"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "vimeo.com"
+          }
+        }
+      }
+    },
     "Vollständigen Artikel lesen" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -13268,8 +14963,29 @@
         }
       }
     },
-    "Von Später Lesen entfernen" : {
-      "extractionState" : "stale",
+    "von Apple ID" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "from Apple ID"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "de Apple ID"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "d’Apple ID"
+          }
+        }
+      }
+    },
+    "Von Später lesen entfernen" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -13291,7 +15007,8 @@
         }
       }
     },
-    "Von Später lesen entfernen" : {
+    "Von Später Lesen entfernen" : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -13331,6 +15048,204 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aperçu"
+          }
+        }
+      }
+    },
+    "Wähle die Sprache für die App. \"System\" verwendet die Gerätesprache." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose the language for the app. \"System\" uses the device language."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige el idioma de la app. \"Sistema\" usa el idioma del dispositivo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez la langue de l’app. « Système » utilise la langue de l’appareil."
+          }
+        }
+      }
+    },
+    "Wähle ein Farbschema passend zum aktuellen Modus" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a color scheme matching the current mode"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige una combinación de colores acorde al modo actual"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez un thème de couleurs adapté au mode actuel"
+          }
+        }
+      }
+    },
+    "Wähle eine Vorlage oder passe mit Schiebereglern an" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose a preset or adjust with sliders"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige un preajuste o ajusta con los controles deslizantes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez un préréglage ou ajustez avec les curseurs"
+          }
+        }
+      }
+    },
+    "Wähle einen Artikel aus der Liste, um ihn hier zu lesen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose an article from the list to read it here."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Elige un artículo de la lista para leerlo aquí."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choisissez un article dans la liste pour le lire ici."
+          }
+        }
+      }
+    },
+    "Wähle Kategorien um mit beliebten Feeds zu starten" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select categories to get started with popular feeds"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona categorías para empezar con feeds populares"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez des catégories pour commencer avec des flux populaires"
+          }
+        }
+      }
+    },
+    "Wähle links eine Einstellung, um sie hier anzuzeigen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose a setting on the left to show it here."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Elige un ajuste a la izquierda para mostrarlo aquí."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choisissez un réglage à gauche pour l’afficher ici."
+          }
+        }
+      }
+    },
+    "Wähle welche Feeds im Start-Tab erscheinen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select which feeds appear in your Home tab"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige qué feeds aparecen en la pestaña de inicio"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez quels flux apparaissent dans l’onglet Accueil"
+          }
+        }
+      }
+    },
+    "Wähle, ob Liste und Reader nebeneinander oder nacheinander erscheinen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choose whether the list and reader appear side by side or one after the other."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Elige si la lista y el lector aparecen uno al lado del otro o uno tras otro."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Choisissez si la liste et le lecteur apparaissent côte à côte ou l’un après l’autre."
+          }
+        }
+      }
+    },
+    "Wähle, ob Wave den System-Modus verwenden soll oder ob du einen eigenen Modus bevorzugst." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choose whether Wave should use the system mode or if you prefer a custom mode."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige si Wave debe usar el modo del sistema o si prefieres un modo personalizado."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez si Wave doit utiliser le mode système ou si vous préférez un mode personnalisé."
           }
         }
       }
@@ -13385,6 +15300,28 @@
         }
       }
     },
+    "was gibt es Neues" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "what’s new"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "qué hay de nuevo"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "quoi de neuf"
+          }
+        }
+      }
+    },
     "Was interessiert dich?" : {
       "localizations" : {
         "en" : {
@@ -13403,6 +15340,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Qu’est-ce qui vous intéresse ?"
+          }
+        }
+      }
+    },
+    "Was ist «Weiterlesen»?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "What is «Continue reading»?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Qué es «Seguir leyendo»?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qu’est-ce que « Continuer la lecture » ?"
           }
         }
       }
@@ -13447,28 +15406,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Quelle est la différence entre Lire plus tard et Favoris ?"
-          }
-        }
-      }
-    },
-    "Was ist «Weiterlesen»?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "What is «Continue reading»?"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¿Qué es «Seguir leyendo»?"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Qu’est-ce que « Continuer la lecture » ?"
           }
         }
       }
@@ -13541,72 +15478,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wave"
-          }
-        }
-      }
-    },
-    "Wave Reader" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader"
-          }
-        }
-      }
-    },
-    "Wave Reader ist ein lokal-orientierter RSS-Feed-Reader für iOS. Deine Privatsphäre steht im Mittelpunkt dieser App. Wave sammelt, speichert oder überträgt keine persönlichen Daten an externe Server." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader is a local-first RSS feed reader for iOS. Your privacy is at the heart of this app. Wave does not collect, store, or transmit any personal data to external servers."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader es un lector de RSS local para iOS. Tu privacidad es el centro de esta app. Wave no recopila, almacena ni transmite datos personales a servidores externos."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader est un lecteur RSS axé sur le local pour iOS. Votre confidentialité est au cœur de cette app. Wave ne collecte, ne stocke ni ne transmet de données personnelles à des serveurs externes."
-          }
-        }
-      }
-    },
-    "Wave Reader — Ein moderner RSS-Feed-Reader mit wunderschönem Liquid Vibes Design. Lokal-orientiert, privat und synchronisiert über iCloud." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader — A modern RSS feed reader with beautiful Liquid Vibes design. Local-first, private, and synced via iCloud."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader — Un lector RSS moderno con un hermoso diseño Liquid Vibes. Local, privado y sincronizado con iCloud."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave Reader — Un lecteur RSS moderne au magnifique design Liquid Vibes. Local, privé et synchronisé via iCloud."
           }
         }
       }
@@ -13787,6 +15658,72 @@
         }
       }
     },
+    "Wave Reader" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader"
+          }
+        }
+      }
+    },
+    "Wave Reader — Ein moderner RSS-Feed-Reader mit wunderschönem Liquid Vibes Design. Lokal-orientiert, privat und synchronisiert über iCloud." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader — A modern RSS feed reader with beautiful Liquid Vibes design. Local-first, private, and synced via iCloud."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader — Un lector RSS moderno con un hermoso diseño Liquid Vibes. Local, privado y sincronizado con iCloud."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader — Un lecteur RSS moderne au magnifique design Liquid Vibes. Local, privé et synchronisé via iCloud."
+          }
+        }
+      }
+    },
+    "Wave Reader ist ein lokal-orientierter RSS-Feed-Reader für iOS. Deine Privatsphäre steht im Mittelpunkt dieser App. Wave sammelt, speichert oder überträgt keine persönlichen Daten an externe Server." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader is a local-first RSS feed reader for iOS. Your privacy is at the heart of this app. Wave does not collect, store, or transmit any personal data to external servers."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader es un lector de RSS local para iOS. Tu privacidad es el centro de esta app. Wave no recopila, almacena ni transmite datos personales a servidores externos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave Reader est un lecteur RSS axé sur le local pour iOS. Votre confidentialité est au cœur de cette app. Wave ne collecte, ne stocke ni ne transmet de données personnelles à des serveurs externes."
+          }
+        }
+      }
+    },
     "Wave sammelt keine Daten von Nutzern, einschließlich Kindern unter 13 Jahren. Die App ist ab 4+ freigegeben und für alle Altersgruppen sicher." : {
       "localizations" : {
         "en" : {
@@ -13853,28 +15790,6 @@
         }
       }
     },
-    "Wave unterstützt RSS 2.0 und Atom-Feeds. Die meisten Blogs, Nachrichtenseiten und Podcasts bieten Feeds in einem dieser Formate." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave supports RSS 2.0 and Atom feeds. Most blogs, news sites, and podcasts offer feeds in one of these formats."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave admite feeds RSS 2.0 y Atom. La mayoría de blogs, sitios de noticias y pódcasts ofrecen feeds en uno de estos formatos."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wave prend en charge les flux RSS 2.0 et Atom. La plupart des blogs, sites d’actualités et podcasts proposent des flux dans l’un de ces formats."
-          }
-        }
-      }
-    },
     "Wave unterstützt optionales «Mit Apple anmelden» beim Onboarding. Dabei gilt:" : {
       "localizations" : {
         "en" : {
@@ -13893,6 +15808,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Wave prend en charge la connexion optionnelle avec Apple lors de la configuration. Les conditions suivantes s’appliquent :"
+          }
+        }
+      }
+    },
+    "Wave unterstützt RSS 2.0 und Atom-Feeds. Die meisten Blogs, Nachrichtenseiten und Podcasts bieten Feeds in einem dieser Formate." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave supports RSS 2.0 and Atom feeds. Most blogs, news sites, and podcasts offer feeds in one of these formats."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave admite feeds RSS 2.0 y Atom. La mayoría de blogs, sitios de noticias y pódcasts ofrecen feeds en uno de estos formatos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wave prend en charge les flux RSS 2.0 et Atom. La plupart des blogs, sites d’actualités et podcasts proposent des flux dans l’un de ces formats."
           }
         }
       }
@@ -14057,6 +15994,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Plus d’options"
+          }
+        }
+      }
+    },
+    "weitergeben" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "send"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "enviar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "envoyer"
           }
         }
       }
@@ -14259,28 +16218,6 @@
         }
       }
     },
-    "Wie funktioniert die Suche?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "How does search work?"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "¿Cómo funciona la búsqueda?"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comment fonctionne la recherche ?"
-          }
-        }
-      }
-    },
     "Wie füge ich einen Feed hinzu?" : {
       "localizations" : {
         "en" : {
@@ -14299,6 +16236,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Comment ajouter un flux ?"
+          }
+        }
+      }
+    },
+    "Wie funktioniert die Suche?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How does search work?"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Cómo funciona la búsqueda?"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comment fonctionne la recherche ?"
           }
         }
       }
@@ -14431,6 +16390,51 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Comment déplacer un flux dans un dossier ?"
+          }
+        }
+      }
+    },
+    "Wie viele Artikel höchstens zurückkommen, von 1 bis 50." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The maximum number of articles to return, from 1 to 50."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Número máximo de artículos que se devuelven, de 1 a 50."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nombre maximal d’articles renvoyés, de 1 à 50."
+          }
+        }
+      }
+    },
+    "Wie viele der neuesten ungelesenen Artikel höchstens zurückkommen, von 1 bis 50. Nennt die Person eine Zahl, genau diese, zum Beispiel 3 bei „meine drei neuesten“." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "The maximum number of the newest unread articles to return, from 1 to 50. If the person names a number, use exactly that number, for example 3 for “my three newest”."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Número máximo de artículos sin leer más recientes que se devuelven, de 1 a 50. Si la persona indica un número, se usa exactamente ese, por ejemplo 3 para “mis tres más recientes”."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Nombre maximal des articles non lus les plus récents à renvoyer, de 1 à 50. Si la personne indique un nombre, c’est exactement celui-ci qui s’applique, par exemple 3 pour « mes trois plus récents »."
           }
         }
       }
@@ -14655,205 +16659,96 @@
         }
       }
     },
-    "Wähle Kategorien um mit beliebten Feeds zu starten" : {
+    "worum geht es" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select categories to get started with popular feeds"
+            "state" : "machine_translated",
+            "value" : "what’s it about"
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selecciona categorías para empezar con feeds populares"
+            "state" : "machine_translated",
+            "value" : "de qué trata"
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sélectionnez des catégories pour commencer avec des flux populaires"
+            "state" : "machine_translated",
+            "value" : "de quoi ça parle"
           }
         }
       }
     },
-    "Wähle die Sprache für die App. \"System\" verwendet die Gerätesprache." : {
+    "𝕏" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose the language for the app. \"System\" uses the device language."
+            "value" : "𝕏"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige el idioma de la app. \"Sistema\" usa el idioma del dispositivo."
+            "value" : "𝕏"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez la langue de l’app. « Système » utilise la langue de l’appareil."
+            "value" : "𝕏"
           }
         }
       }
     },
-    "Wähle ein Farbschema passend zum aktuellen Modus" : {
+    "Zähler auf dem App-Symbol am Home-Bildschirm — nicht in der App-Liste" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose a color scheme matching the current mode"
+            "state" : "machine_translated",
+            "value" : "Badge count on the app icon on the Home Screen — not in the in-app list"
           }
         },
         "es" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elige una combinación de colores acorde al modo actual"
+            "state" : "machine_translated",
+            "value" : "Contador en el icono de la app en la pantalla de inicio — no en la lista de la app"
           }
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez un thème de couleurs adapté au mode actuel"
+            "state" : "machine_translated",
+            "value" : "Compteur sur l’icône de l’app à l’écran d’accueil — pas dans la liste de l’app"
           }
         }
       }
     },
-    "Wähle eine Vorlage oder passe mit Schiebereglern an" : {
+    "Zähler zurücksetzen (%lld)" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose a preset or adjust with sliders"
+            "value" : "Reset counter (%lld)"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige un preajuste o ajusta con los controles deslizantes"
+            "value" : "Restablecer contador (%lld)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez un préréglage ou ajustez avec les curseurs"
-          }
-        }
-      }
-    },
-    "Wähle einen Artikel aus der Liste, um ihn hier zu lesen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Choose an article from the list to read it here."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Elige un artículo de la lista para leerlo aquí."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Choisissez un article dans la liste pour le lire ici."
-          }
-        }
-      }
-    },
-    "Wähle links eine Einstellung, um sie hier anzuzeigen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Choose a setting on the left to show it here."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Elige un ajuste a la izquierda para mostrarlo aquí."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Choisissez un réglage à gauche pour l’afficher ici."
-          }
-        }
-      }
-    },
-    "Wähle welche Feeds im Start-Tab erscheinen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select which feeds appear in your Home tab"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elige qué feeds aparecen en la pestaña de inicio"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez quels flux apparaissent dans l’onglet Accueil"
-          }
-        }
-      }
-    },
-    "Wähle, ob Liste und Reader nebeneinander oder nacheinander erscheinen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Choose whether the list and reader appear side by side or one after the other."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Elige si la lista y el lector aparecen uno al lado del otro o uno tras otro."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Choisissez si la liste et le lecteur apparaissent côte à côte ou l’un après l’autre."
-          }
-        }
-      }
-    },
-    "Wähle, ob Wave den System-Modus verwenden soll oder ob du einen eigenen Modus bevorzugst." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose whether Wave should use the system mode or if you prefer a custom mode."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elige si Wave debe usar el modo del sistema o si prefieres un modo personalizado."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez si Wave doit utiliser le mode système ou si vous préférez un mode personnalisé."
+            "value" : "Réinitialiser le compteur (%lld)"
           }
         }
       }
     },
     "Zeigt deine ungelesenen Artikel." : {
+      "extractionState" : "stale",
       "localizations" : {
         "en" : {
           "stringUnit" : {
@@ -15036,6 +16931,28 @@
         }
       }
     },
+    "Zusammenfassung" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "summary"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "resumen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "résumé"
+          }
+        }
+      }
+    },
     "Zusammenfassung anzeigen" : {
       "localizations" : {
         "en" : {
@@ -15142,712 +17059,6 @@
           "stringUnit" : {
             "state" : "machine_translated",
             "value" : "Deux colonnes"
-          }
-        }
-      }
-    },
-    "Zähler auf dem App-Symbol am Home-Bildschirm — nicht in der App-Liste" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Badge count on the app icon on the Home Screen — not in the in-app list"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Contador en el icono de la app en la pantalla de inicio — no en la lista de la app"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Compteur sur l’icône de l’app à l’écran d’accueil — pas dans la liste de l’app"
-          }
-        }
-      }
-    },
-    "Zähler zurücksetzen (%lld)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reset counter (%lld)"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Restablecer contador (%lld)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réinitialiser le compteur (%lld)"
-          }
-        }
-      }
-    },
-    "buildingvibes.de" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "buildingvibes.de"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "buildingvibes.de"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "buildingvibes.de"
-          }
-        }
-      }
-    },
-    "buildingvibes.de/wave/support" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "buildingvibes.de/wave/support"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "buildingvibes.de/wave/support"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "buildingvibes.de/wave/support"
-          }
-        }
-      }
-    },
-    "iCloud" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud"
-          }
-        }
-      }
-    },
-    "iCloud & Synchronisierung" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud & Sync"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud y sincronización"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud et synchronisation"
-          }
-        }
-      }
-    },
-    "iCloud ist aktuell nicht verfügbar." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud is currently unavailable."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud no está disponible actualmente."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud n’est actuellement pas disponible."
-          }
-        }
-      }
-    },
-    "iCloud-Daten werden geladen…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Loading iCloud data…"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cargando datos de iCloud…"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chargement des données iCloud…"
-          }
-        }
-      }
-    },
-    "iCloud-Löschen braucht einen aktiven Sync-Speicher. Bitte zuerst neu starten oder Apple verknüpfen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "iCloud deletion requires an active sync store. Please restart first or link with Apple."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "La eliminación en iCloud requiere un almacén de sincronización activo. Reinicia primero o vincula con Apple."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "La suppression iCloud nécessite un stockage de synchronisation actif. Veuillez d’abord redémarrer ou relier avec Apple."
-          }
-        }
-      }
-    },
-    "iCloud-Synchronisierung" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud Sync"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sincronización iCloud"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Synchronisation iCloud"
-          }
-        }
-      }
-    },
-    "iCloud-Synchronisierung (falls aktiviert)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iCloud sync (if enabled)"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sincronización iCloud (si está activada)"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Synchronisation iCloud (si activée)"
-          }
-        }
-      }
-    },
-    "iOS Hintergrundaktualisierung ist auf diesem Gerät eingeschränkt." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iOS Background App Refresh is restricted on this device."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La actualización en segundo plano de iOS está restringida en este dispositivo."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L’actualisation en arrière-plan iOS est restreinte sur cet appareil."
-          }
-        }
-      }
-    },
-    "iOS Hintergrundaktualisierung ist deaktiviert (Einstellungen > Allgemein > Hintergrundaktualisierung)." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iOS Background App Refresh is disabled (Settings > General > Background App Refresh)."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La actualización en segundo plano de iOS está desactivada (Ajustes > General > Actualización en segundo plano)."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L’actualisation en arrière-plan iOS est désactivée (Réglages > Général > Actualiser en arrière-plan)."
-          }
-        }
-      }
-    },
-    "iOS Hintergrundaktualisierung ist derzeit nicht verfügbar." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "iOS Background App Refresh is currently unavailable."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La actualización en segundo plano de iOS no está disponible actualmente."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L’actualisation en arrière-plan iOS n’est actuellement pas disponible."
-          }
-        }
-      }
-    },
-    "noch" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "left"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "restante"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "restant"
-          }
-        }
-      }
-    },
-    "ungelesen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "unread"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "no leídos"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "non lus"
-          }
-        }
-      }
-    },
-    "vimeo.com" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "vimeo.com"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "vimeo.com"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "vimeo.com"
-          }
-        }
-      }
-    },
-    "von Apple ID" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "from Apple ID"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "de Apple ID"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "d’Apple ID"
-          }
-        }
-      }
-    },
-    "Älteste zuerst" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oldest first"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Más antiguos primero"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Plus anciens d’abord"
-          }
-        }
-      }
-    },
-    "Änderung nicht gespeichert" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Change Not Saved"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Cambio no guardado"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Modification non enregistrée"
-          }
-        }
-      }
-    },
-    "Öffnet GitHub im Browser" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Opens GitHub in the browser."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Abre GitHub en el navegador."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Ouvre GitHub dans le navigateur."
-          }
-        }
-      }
-    },
-    "Öffnet den Artikel in Wave und zeigt die Übersetzung an." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opens the article in Wave and shows the translation."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abre el artículo en Wave y muestra la traducción."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ouvre l’article dans Wave et affiche la traduction."
-          }
-        }
-      }
-    },
-    "Öffnet den Artikel in Wave." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Opens the article in Wave."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Abre el artículo en Wave."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "machine_translated",
-            "value" : "Ouvre l’article dans Wave."
-          }
-        }
-      }
-    },
-    "Über" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "About"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Acerca de"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "À propos"
-          }
-        }
-      }
-    },
-    "Über OPML" : {
-      "extractionState" : "stale",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "About OPML"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Acerca de OPML"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "À propos d’OPML"
-          }
-        }
-      }
-    },
-    "Übernehmen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apply"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aplicar"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Appliquer"
-          }
-        }
-      }
-    },
-    "Überprüfe deine Internetverbindung und versuche es erneut." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Check your internet connection and try again."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Comprueba tu conexión a internet e inténtalo de nuevo."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vérifiez votre connexion internet et réessayez."
-          }
-        }
-      }
-    },
-    "Übersetzen" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Translate"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Traducir"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Traduire"
-          }
-        }
-      }
-    },
-    "Übersicht" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Overview"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Resumen"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aperçu"
-          }
-        }
-      }
-    },
-    "Überspringen, ich füge selbst Feeds hinzu" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skip, I'll add feeds myself"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Omitir, añadiré feeds manualmente"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Passer, j’ajouterai des flux moi-même"
-          }
-        }
-      }
-    },
-    "„Nur lokal zurücksetzen“ entfernt alle Daten auf diesem Gerät — inklusive Feeds und Ordner. Deine iCloud-Kopie bleibt erhalten und wird nach erneutem Apple-Login und Neustart wieder geladen.\n\n„Alles inkl. iCloud löschen“ entfernt zusätzlich die Feeds und Ordner in iCloud — diese Änderung wird auf alle deine Apple-Geräte mit Wave übertragen." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“Reset locally only” removes all data on this device — including feeds and folders. Your iCloud copy is kept and will be reloaded after you link with Apple again and restart the app.\n\n“Delete everything incl. iCloud” additionally removes the feeds and folders in iCloud — this change is propagated via iCloud to all your Apple devices running Wave."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "«Restablecer solo localmente» elimina todos los datos en este dispositivo, incluidos feeds y carpetas. Tu copia en iCloud se conserva y se volverá a cargar tras iniciar sesión de nuevo con Apple y reiniciar la app.\n\n«Eliminar todo incl. iCloud» elimina además los feeds y carpetas en iCloud; este cambio se propaga vía iCloud a todos tus dispositivos Apple con Wave."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "« Réinitialiser localement uniquement » supprime toutes les données sur cet appareil — flux et dossiers inclus. Ta copie iCloud est conservée et sera rechargée après une nouvelle connexion avec Apple et un redémarrage.\n\n« Tout supprimer, iCloud compris » supprime en plus les flux et dossiers dans iCloud — cette modification est propagée via iCloud à tous tes appareils Apple avec Wave."
-          }
-        }
-      }
-    },
-    "𝕏" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "𝕏"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "𝕏"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "𝕏"
           }
         }
       }

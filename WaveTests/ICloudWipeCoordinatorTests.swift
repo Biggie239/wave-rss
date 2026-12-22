@@ -15,7 +15,7 @@ struct ICloudWipeCoordinatorTests {
             ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             SyncedProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         container = try ModelContainer(for: schema, configurations: [config])
         suiteName = "com.buildingvibes.wave.tests.ICloudWipeCoordinator.\(UUID().uuidString)"
         UserDefaults().removePersistentDomain(forName: suiteName)
@@ -194,6 +194,26 @@ struct ICloudWipeCoordinatorTests {
 
         #expect(waiter.startedAfter == wipeStartedAt)
         #expect(defaults.bool(forKey: Constants.UserDefaultsKeys.pendingICloudDeleteExport))
+    }
+
+    @Test func completePendingExportSkipsIsolatedLaunchWithoutTouchingMarkersOrRuntime() async {
+        let wipeStartedAt = Date(timeIntervalSince1970: 1_700_000_000)
+        defaults.set(true, forKey: Constants.UserDefaultsKeys.pendingICloudDeleteExport)
+        defaults.set(wipeStartedAt, forKey: Constants.UserDefaultsKeys.pendingICloudDeleteExportStartedAt)
+        defaults.set(false, forKey: Constants.UserDefaultsKeys.useICloudSync)
+        let runtime = FakeRuntime(container: container)
+
+        await ICloudWipeCoordinator.completePendingExportIfNeeded(
+            defaults: defaults,
+            runtime: runtime,
+            exportWaiter: ExplodingExportWaiter(),
+            isIsolatedLaunch: true
+        )
+
+        #expect(runtime.reloadCount == 0)
+        #expect(defaults.bool(forKey: Constants.UserDefaultsKeys.pendingICloudDeleteExport))
+        #expect(defaults.object(forKey: Constants.UserDefaultsKeys.pendingICloudDeleteExportStartedAt) as? Date == wipeStartedAt)
+        #expect(defaults.bool(forKey: Constants.UserDefaultsKeys.useICloudSync) == false)
     }
 }
 

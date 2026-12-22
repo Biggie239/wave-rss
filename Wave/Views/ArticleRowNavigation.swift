@@ -8,8 +8,8 @@ import SwiftUI
 final class IPadArticleSelectionModel {
     var selectedArticleID: UUID?
     /// Counts taps on list rows, including a second tap on the article that
-    /// is already selected. Routes from intents or layout restore do not
-    /// count: they decide the column visibility themselves (B-039).
+    /// is already selected. Programmatic selection does not count: the rule
+    /// for columns covering the reader (B-039) is for list taps only.
     private(set) var listPicks = 0
 
     /// Programmatic selection (intent route, layout continuity).

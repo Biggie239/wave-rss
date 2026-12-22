@@ -19,7 +19,7 @@ struct ArticleOGImageBackfillTests {
 
     private func makeContext() throws -> ModelContext {
         let schema = Schema([Article.self, RSSFeed.self, FeedLocalState.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         return ModelContext(container)
     }

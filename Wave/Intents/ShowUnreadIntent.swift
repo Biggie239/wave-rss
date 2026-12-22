@@ -16,13 +16,20 @@ import AppIntents
 struct ShowUnreadIntent: AppIntent {
 
     static let title: LocalizedStringResource = "Ungelesene Artikel zeigen"
-    static let description = IntentDescription("Zeigt deine ungelesenen Artikel.")
+    static let description = IntentDescription(
+        "Gibt die neuesten ungelesenen Artikel aus Wave zurück, neueste zuerst, mit Titel und Feed.",
+        searchKeywords: ["Neuigkeiten", "was gibt es Neues", "Nachrichten"]
+    )
 
     /// Number of articles to return. Clamped to 1…50 inside `unreadEntities`;
     /// Shortcuts UI can pass arbitrary values (negative, zero, huge integers)
     /// from user-edited parameter fields, so we must never trust this raw.
-    @Parameter(title: "Anzahl", default: 5)
+    @Parameter(title: "Anzahl", description: "Wie viele der neuesten ungelesenen Artikel höchstens zurückkommen, von 1 bis 50. Nennt die Person eine Zahl, genau diese, zum Beispiel 3 bei „meine drei neuesten“.", default: 5)
     var limit: Int
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$limit) ungelesene Artikel zeigen")
+    }
 
     @Dependency
     var store: CurrentContainerArticleStore
@@ -56,8 +63,12 @@ struct ShowUnreadIntent: AppIntent {
     /// Builds a pluralization-aware dialog for the returned article list.
     ///
     /// - 0 articles → "Du hast keine ungelesenen Artikel."
-    /// - 1 article  → "Du hast einen ungelesenen Artikel: „<title>“."
-    /// - n articles → "Du hast <n> ungelesene Artikel. Der neueste ist „<title>“."
+    /// - 1 article  → "Dein neuester ungelesener Artikel ist „<title>“."
+    /// - n articles → "Hier sind deine <n> neuesten ungelesenen Artikel. Der neueste ist „<title>“."
+    ///
+    /// The count is how many articles came back, at most `limit`, not how many
+    /// are unread in total, so the wording never claims a total (device check
+    /// 2026-12-21: "Du hast 5 ungelesene Artikel" with far more unread).
     ///
     /// The newest title is always the first element because `unreadArticles`
     /// sorts descending by `publishedAt`.
@@ -70,7 +81,7 @@ struct ShowUnreadIntent: AppIntent {
     ///
     /// **Why a manual 0/1/n switch instead of a plural-variation catalog entry:**
     /// the zero case is a different sentence, not a plural form of the others,
-    /// and the singular case adds a colon the plural case does not have. All four
+    /// and the singular case is worded differently from the plural case. All four
     /// shipped languages (de/en/es/fr) share the one/other plural split, so the
     /// switch is exact for them. A proper `.stringsdict`-style variation stays on
     /// the follow-up list for languages with richer plural rules.
@@ -79,9 +90,9 @@ struct ShowUnreadIntent: AppIntent {
         case 0:
             return String(localized: "Du hast keine ungelesenen Artikel.")
         case 1:
-            return String(localized: "Du hast einen ungelesenen Artikel: \(items[0].title.localizedQuoted()).")
+            return String(localized: "Dein neuester ungelesener Artikel ist \(items[0].title.localizedQuoted()).")
         default:
-            return String(localized: "Du hast \(items.count) ungelesene Artikel. Der neueste ist \(items[0].title.localizedQuoted()).")
+            return String(localized: "Hier sind deine \(items.count) neuesten ungelesenen Artikel. Der neueste ist \(items[0].title.localizedQuoted()).")
         }
     }
 }

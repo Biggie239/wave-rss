@@ -8,11 +8,9 @@ extension ProcessGlobalUserDefaultsTests {
 struct AccountManagerTests {
     private func makeModelContext() throws -> ModelContext {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self])
-        let configuration = ModelConfiguration(
+        let configuration = TestStores.configuration(
             "AccountManagerTests-\(UUID().uuidString)",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: schema
         )
         let modelContainer = try ModelContainer(for: schema, configurations: [configuration])
         return ModelContext(modelContainer)

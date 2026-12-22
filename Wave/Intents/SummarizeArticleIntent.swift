@@ -50,10 +50,17 @@ enum SummarizeIntentError: Error, CustomLocalizedStringResourceConvertible {
 struct SummarizeArticleIntent: AppIntent {
 
     static let title: LocalizedStringResource = "Artikel zusammenfassen"
-    static let description = IntentDescription("Fasst einen Artikel on-device zusammen.")
+    static let description = IntentDescription(
+        "Fasst einen Artikel aus Wave auf dem Gerät in wenigen Sätzen zusammen und gibt die Zusammenfassung als Antwort aus. Wave speichert sie beim Artikel; der Lesestatus ändert sich nicht.",
+        searchKeywords: ["Zusammenfassung", "Kurzfassung", "worum geht es"]
+    )
 
-    @Parameter(title: "Artikel")
+    @Parameter(title: "Artikel", description: "Der Wave-Artikel, der zusammengefasst wird.")
     var article: ArticleEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$article) zusammenfassen")
+    }
 
     @Dependency
     var summarizer: CurrentContainerArticleSummarizer

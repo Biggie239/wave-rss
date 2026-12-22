@@ -147,6 +147,7 @@ struct StoreRecoveryTests {
     @Test func pendingWipeWaitsForAPersistentContainer() throws {
         let defaults = try makeDefaults()
         defaults.set(true, forKey: Constants.UserDefaultsKeys.pendingLocalDataWipe)
+        // The in-memory last resort is the subject here, so no `TestStores` (B-105).
         let container = try ModelContainerFactory.makeModelContainer(inMemory: true)
 
         DataResetManager.performPendingLocalWipeIfNeeded(container: container, defaults: defaults, isPersistentContainer: false)
@@ -313,7 +314,7 @@ struct StoreRecoveryTests {
         }
         let defaults = try makeDefaults()
         StoreFileNames(local: "WaveLocal-1970", cloud: "WaveCloud", retired: ["WaveLocal"]).save(to: defaults)
-        let context = ModelContext(try ModelContainerFactory.makeModelContainer(inMemory: true))
+        let context = ModelContext(try ModelContainerFactory.makeModelContainer(storeDirectory: TestStores.newDirectory()))
 
         try DataResetManager.wipeAllContent(in: context, storeDirectory: directory, defaults: defaults)
 
@@ -348,7 +349,7 @@ struct StoreRecoveryTests {
         try fileManager.setAttributes([.posixPermissions: 0o555], ofItemAtPath: support.path(percentEncoded: false))
         let defaults = try makeDefaults()
         StoreFileNames(local: "WaveLocal-1970", cloud: "WaveCloud", retired: ["WaveLocal"]).save(to: defaults)
-        let context = ModelContext(try ModelContainerFactory.makeModelContainer(inMemory: true))
+        let context = ModelContext(try ModelContainerFactory.makeModelContainer(storeDirectory: TestStores.newDirectory()))
         context.insert(RSSFeed(title: "Still here", url: URL(string: "https://example.org/f")!))
         try context.save()
 

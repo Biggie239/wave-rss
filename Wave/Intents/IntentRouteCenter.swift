@@ -101,6 +101,7 @@ final class IntentRouteCenter {
             // which is harmless — there is no route to claim anyway.
             navigationClaimed = false
             claimedLayout = nil
+            isHeldBack = false
         }
     }
 
@@ -173,6 +174,17 @@ final class IntentRouteCenter {
     /// after an iPhone-first claim can re-arm.
     private var claimedLayout: IntentRouteLayoutKind?
 
+    /// The window that won the claim is still closing the Daily Digest. No
+    /// shell of any window gets the route meanwhile, whatever its layout.
+    private var isHeldBack = false
+
+    /// Keeps the claimed route for its window until
+    /// `rearmNavigationClaimIfPending()` runs or a new route is assigned.
+    func holdBackClaimedRoute() {
+        guard pendingArticleRoute != nil, navigationClaimed else { return }
+        isHeldBack = true
+    }
+
     /// Atomically claims the pending navigation route for the calling window.
     ///
     /// Returns the current `pendingArticleRoute` on the first unclaimed call,
@@ -203,6 +215,7 @@ final class IntentRouteCenter {
     /// live scenes with different size classes can therefore claim twice;
     /// `shouldNavigate` still skips when the article is already on screen.
     func claimNavigation(forLayout layout: IntentRouteLayoutKind) -> ArticleRoute? {
+        guard !isHeldBack else { return nil }
         if claimedLayout != layout {
             navigationClaimed = false
             claimedLayout = layout
@@ -218,6 +231,7 @@ final class IntentRouteCenter {
     /// intent would never push. No-op when nothing is pending.
     func rearmNavigationClaimIfPending() {
         guard pendingArticleRoute != nil else { return }
+        isHeldBack = false
         navigationClaimed = false
     }
 

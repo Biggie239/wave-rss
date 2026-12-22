@@ -1,5 +1,6 @@
 import AppIntents
 import CoreSpotlight
+import CoreTransferable
 
 /// App Intents entity representing a single RSS article.
 ///
@@ -16,17 +17,27 @@ struct ArticleEntity: AppEntity, Identifiable {
     @Property(title: "Titel")
     var title: String
 
-    @Property(title: "Feed")
+    @Property(title: "Feed-Name")
     var feedName: String
 
     @Property(title: "Gelesen")
     var isRead: Bool
+
+    @Property(title: "Für später gespeichert")
+    var isReadLater: Bool
+
+    @Property(title: "Artikel-Link")
+    var link: URL?
 
     init(_ snapshot: ArticleSnapshot) {
         self.id = snapshot.id
         self.title = snapshot.title
         self.feedName = snapshot.feedName
         self.isRead = snapshot.isRead
+        self.isReadLater = snapshot.isReadLater
+        // Every path into the entity is checked here, whoever built the
+        // snapshot (B-107).
+        self.link = ArticleSnapshot.shareableLink(snapshot.link)
     }
 
     // MARK: - AppEntity
@@ -38,6 +49,44 @@ struct ArticleEntity: AppEntity, Identifiable {
     }
 
     static let defaultQuery = ArticleEntityQuery()
+}
+
+// MARK: - Sharing
+
+/// Lets Siri and Shortcuts hand an article to other apps, for example "send
+/// this article to Notes": as text with title and link, and as its web link.
+/// Articles without a real link only offer their title as text. The link
+/// is checked again on the way out, so a value set after creation cannot
+/// slip through.
+///
+/// **Text comes first:** Shortcuts writes the first representation to a file
+/// when it passes the article on. A URL becomes a binary property list there,
+/// which Notes shows as an unreadable attachment (device check 2026-12-21).
+/// Text arrives as a file too; `ArticleTitleAndLinkIntent` returns a `String`.
+extension ArticleEntity: Transferable {
+    nonisolated static var transferRepresentation: some TransferRepresentation {
+        ProxyRepresentation(exporting: \.shareText)
+        ProxyRepresentation(exporting: { (entity: ArticleEntity) -> URL in
+            guard let link = entity.sharedLink else { throw ArticleShareError.noLink }
+            return link
+        })
+        .exportingCondition { $0.sharedLink != nil }
+    }
+
+    /// The link as it may leave the app, or nil.
+    nonisolated var sharedLink: URL? {
+        ArticleSnapshot.shareableLink(link)
+    }
+
+    /// Title and link on separate lines; the title alone without a link.
+    nonisolated var shareText: String {
+        guard let sharedLink else { return title }
+        return "\(title)\n\(sharedLink.absoluteString)"
+    }
+}
+
+nonisolated enum ArticleShareError: Error {
+    case noLink
 }
 
 // MARK: - Spotlight

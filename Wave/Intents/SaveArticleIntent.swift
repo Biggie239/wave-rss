@@ -11,10 +11,17 @@ import AppIntents
 struct SaveArticleIntent: AppIntent {
 
     static let title: LocalizedStringResource = "Artikel speichern"
-    static let description = IntentDescription("Speichert einen Artikel für später.")
+    static let description = IntentDescription(
+        "Legt einen Artikel aus Wave auf die Liste „Später lesen“. Der Lesestatus des Artikels ändert sich dabei nicht.",
+        searchKeywords: ["später lesen", "merken", "Leseliste"]
+    )
 
-    @Parameter(title: "Artikel")
+    @Parameter(title: "Artikel", description: "Der Wave-Artikel, der für später gespeichert wird.")
     var article: ArticleEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$article) für später speichern")
+    }
 
     @Dependency
     var store: CurrentContainerArticleStore

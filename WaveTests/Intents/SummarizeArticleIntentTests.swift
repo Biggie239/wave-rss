@@ -114,7 +114,7 @@ struct SummarizeArticleIntentTests {
     @Test func adapterReturnsCachedSummaryWithoutCallingService() async throws {
         // Build in-memory container
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = container.mainContext
 
@@ -177,7 +177,7 @@ struct SummarizeArticleIntentTests {
         """
 
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = container.mainContext
 
@@ -227,7 +227,7 @@ struct SummarizeArticleIntentTests {
     /// adapter's `catch` block must convert to `couldNotLoad`.
     @Test func adapterMapsExtractionFailureToCouldNotLoad() async throws {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = container.mainContext
 
@@ -285,7 +285,7 @@ struct SummarizeArticleIntentTests {
     /// Uses a 0.2 s deadline so the test completes in well under 1 s.
     @Test func deadlineWinsKeepsFullContentNil() async throws {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = container.mainContext
 
@@ -364,7 +364,7 @@ struct SummarizeArticleIntentTests {
 
     @Test func adapterThrowsArticleNotFoundForUnknownID() async throws {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
 
         let originalContainer = ModelContainerFactory.current
@@ -413,7 +413,7 @@ struct SummarizeArticleIntentTests {
         """
 
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = container.mainContext
 

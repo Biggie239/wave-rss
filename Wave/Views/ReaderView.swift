@@ -269,6 +269,7 @@ struct ReaderView: View {
                         restorePlan.userDidTakeOver()
                     }
                 }
+                .accessibilityIdentifier("reader.root")
             }
 
             // Reading progress bar — rendered in its own child expression so

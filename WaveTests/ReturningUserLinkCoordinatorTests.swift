@@ -19,7 +19,7 @@ struct ReturningUserLinkCoordinatorTests {
     private func makeContainer() throws -> ModelContainer {
         try ModelContainer(
             for: RSSFeed.self,
-            configurations: ModelConfiguration(isStoredInMemoryOnly: true)
+            configurations: TestStores.configuration()
         )
     }
 
@@ -209,7 +209,7 @@ struct OnboardingDraftAdoptionTests {
             ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             SyncedProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         return ModelContext(try ModelContainer(for: schema, configurations: [config]))
     }
 

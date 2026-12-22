@@ -12,7 +12,7 @@ struct ProfileSyncServiceTests {
             ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             SyncedProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         return ModelContext(container)
     }
@@ -187,7 +187,7 @@ final class ReturningUserProbeManagerTests {
             ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             SyncedProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = ModelContext(container)
 
@@ -222,7 +222,7 @@ final class ReturningUserProbeManagerTests {
             ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             SyncedProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = ModelContext(container)
 

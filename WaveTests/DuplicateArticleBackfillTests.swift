@@ -8,11 +8,9 @@ struct DuplicateArticleBackfillTests {
 
     private func makeContext() throws -> ModelContext {
         let schema = Schema([User.self, RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, ReadingProgress.self])
-        let configuration = ModelConfiguration(
+        let configuration = TestStores.configuration(
             "Tests-Backfill-\(UUID().uuidString)",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: schema
         )
         let container = try ModelContainer(for: schema, configurations: [configuration])
         return ModelContext(container)

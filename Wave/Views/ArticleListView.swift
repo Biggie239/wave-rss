@@ -534,11 +534,8 @@ struct ArticleCardView: View, Equatable {
         VStack(alignment: .leading, spacing: 0) {
             if let imageURL = article.imageURL {
                 RetryingAsyncImage(url: imageURL) { image in
-                    image
-                        .resizable()
-                        .aspectRatio(16/9, contentMode: .fill)
+                    CroppedFillImage(image: image)
                         .frame(height: 180)
-                        .clipped()
                         .accessibilityHidden(true)
                         .overlay(alignment: .center) {
                             if article.isRead {

@@ -88,8 +88,8 @@ struct IPadColumnOverlayPolicyTests {
         selection.select(UUID())
         IPadThreeColumnArticleRoute.accept(articleID: UUID(), selection: selection, readingInsights: insights)
 
-        // Nothing for the pick observer to react to: an intent keeps the
-        // column visibility it sets, whatever width was measured last.
+        // Nothing for the pick observer to react to: an intent leaves the
+        // columns alone, whatever width was measured last.
         #expect(selection.listPicks == 0)
     }
 
@@ -101,6 +101,67 @@ struct IPadColumnOverlayPolicyTests {
 
         columns.articlePickedFromList()
 
+        #expect(columns.columnVisibility == .all)
+    }
+
+    // MARK: - Too narrow for three columns (iOS 18, B-106)
+
+    @MainActor
+    private func fit(_ columns: IPadColumnPresentation, width: CGFloat) {
+        columns.fitSidebar(containerWidth: width, sidebarWidth: 280, listWidth: 420)
+    }
+
+    /// iPad Pro 11: 834 pt upright leave the reader 134 pt, 1194 pt leave 494.
+    @Test func readerNeedsTheWidthOfASmallPhone() {
+        func fits(_ width: CGFloat) -> Bool {
+            IPadColumnOverlayPolicy.readerFitsBesideAllColumns(containerWidth: width, sidebarWidth: 280, listWidth: 420)
+        }
+        #expect(!fits(834))
+        #expect(!fits(1019))
+        #expect(fits(1020))
+        #expect(fits(1194))
+        #expect(fits(0), "Not measured yet")
+    }
+
+    @MainActor
+    @Test func sidebarGivesWayWhenTheReaderHasNoRoom() {
+        let columns = IPadColumnPresentation()
+        fit(columns, width: 1194)
+        #expect(columns.columnVisibility == .all)
+
+        fit(columns, width: 834)
+        #expect(columns.columnVisibility == .doubleColumn)
+    }
+
+    @MainActor
+    @Test func sidebarOpenedUprightGivesWayToTheNextArticle() {
+        let columns = IPadColumnPresentation()
+        fit(columns, width: 834)
+        columns.columnVisibility = .all
+
+        fit(columns, width: 834)
+        #expect(columns.columnVisibility == .doubleColumn)
+    }
+
+    /// Wave never opens a column here: whoever closed the sidebar last wins.
+    @MainActor
+    @Test func fittingNeverOpensAColumn() {
+        for visibility in [NavigationSplitViewVisibility.doubleColumn, .detailOnly] {
+            let columns = IPadColumnPresentation()
+            fit(columns, width: 834)
+            columns.columnVisibility = .all
+            columns.columnVisibility = visibility
+            fit(columns, width: 834)
+            #expect(columns.columnVisibility == visibility)
+            fit(columns, width: 1194)
+            #expect(columns.columnVisibility == visibility)
+        }
+    }
+
+    @MainActor
+    @Test func unknownWidthChangesNothing() {
+        let columns = IPadColumnPresentation()
+        fit(columns, width: 0)
         #expect(columns.columnVisibility == .all)
     }
 }

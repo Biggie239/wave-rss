@@ -20,7 +20,7 @@ struct ReadingStatsServiceTests {
             RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self,
             ReadingStats.self, ReadingProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         return ModelContext(container)
     }

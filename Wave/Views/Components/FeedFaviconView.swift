@@ -6,14 +6,23 @@ struct FeedFaviconView: View {
     var size: CGFloat = 28
     var cornerRadius: CGFloat = 6
 
-    /// Deterministic color based on feed URL hash
+    private static let fallbackColors: [Color] = [
+        .red, .orange, .yellow, .green, .mint,
+        .teal, .cyan, .blue, .indigo, .purple, .pink
+    ]
+
+    /// Same feed, same color: on every launch and every device.
     private var fallbackColor: Color {
-        let colors: [Color] = [
-            .red, .orange, .yellow, .green, .mint,
-            .teal, .cyan, .blue, .indigo, .purple, .pink
-        ]
-        let hash = abs(feed.url.absoluteString.hashValue)
-        return colors[hash % colors.count]
+        Self.fallbackColors[Self.colorIndex(for: feed.url, colorCount: Self.fallbackColors.count)]
+    }
+
+    /// FNV-1a over the feed URL. `hashValue` is no option here: Swift seeds it
+    /// anew for every process, so the colors changed with each launch (B-102).
+    nonisolated static func colorIndex(for url: URL, colorCount: Int) -> Int {
+        let hash = url.absoluteString.utf8.reduce(0xcbf2_9ce4_8422_2325 as UInt64) { hash, byte in
+            (hash ^ UInt64(byte)) &* 0x0000_0100_0000_01b3
+        }
+        return Int(hash % UInt64(colorCount))
     }
 
     /// Extract initials from feed title (first 1-2 characters)

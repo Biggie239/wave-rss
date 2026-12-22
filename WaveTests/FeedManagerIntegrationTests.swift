@@ -19,7 +19,7 @@ struct FeedManagerIntegrationTests {
 
     init() throws {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         modelContainer = try ModelContainer(for: schema, configurations: [config])
         modelContext = ModelContext(modelContainer)
     }
@@ -221,7 +221,7 @@ struct FeedManagerIntegrationTests {
     @Test func feedManagerMarkAsReadAndUnread() async throws {
         let result = try await MainActor.run { () throws -> (Bool, Bool, Int, Bool, Int) in
             let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-            let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+            let config = TestStores.configuration()
             let localContainer = try ModelContainer(for: schema, configurations: [config])
             let localContext = ModelContext(localContainer)
 
@@ -413,7 +413,7 @@ final class FeedManagerIntegrationPerformanceTests: XCTestCase {
 
     override func setUpWithError() throws {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         modelContainer = try ModelContainer(for: schema, configurations: [config])
         modelContext = ModelContext(modelContainer)
     }

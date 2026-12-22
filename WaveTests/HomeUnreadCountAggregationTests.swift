@@ -25,7 +25,7 @@ struct HomeUnreadCountAggregationTests {
 
     private func makeContext() throws -> ModelContext {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         return ModelContext(container)
     }

@@ -19,7 +19,7 @@ struct ArticleRelativeTimeTests {
     }
 
     @Test func hoursFollowTheLanguage() {
-        #expect(text(10 * 3600, "en") == "10 hr. ago")
+        #expect(text(10 * 3600, "en") == "10 hr ago")
         #expect(text(10 * 3600, "de") == "vor 10 Std.")
         #expect(text(10 * 3600, "es") == "hace 10 h")
         #expect(text(10 * 3600, "fr") == "il y a 10 h")
@@ -32,8 +32,16 @@ struct ArticleRelativeTimeTests {
         #expect(text(3 * 86400, "es") == "hace 3 d")
     }
 
+    /// Same spelling as the reading time beside it ("4 min"), in every region.
+    @Test(arguments: ["en", "en_US", "en_GB", "en_AU", "en_CA", "en_DE"])
+    func englishUnitsHaveNoPeriod(_ locale: String) {
+        #expect(text(18 * 60, locale) == "18 min ago")
+        #expect(text(2 * 3600, locale) == "2 hr ago")
+        #expect(text(3 * 86400, locale) == "3 days ago")
+    }
+
     @Test func partialUnitsAreRoundedDown() {
-        #expect(text(119 * 60, "en") == "1 hr. ago")
+        #expect(text(119 * 60, "en") == "1 hr ago")
         #expect(text(47 * 3600, "en") == "1 day ago")
     }
 

@@ -430,9 +430,7 @@ private struct YouTubePreviewCard: View {
                             AsyncImage(url: thumbnailURL) { phase in
                                 switch phase {
                                 case .success(let image):
-                                    image
-                                        .resizable()
-                                        .aspectRatio(16/9, contentMode: .fill)
+                                    CroppedFillImage(image: image)
                                 case .failure:
                                     thumbnailPlaceholder
                                 case .empty:

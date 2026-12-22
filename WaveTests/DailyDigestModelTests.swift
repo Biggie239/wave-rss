@@ -24,7 +24,7 @@ struct DailyDigestModelTests {
 
     private func makeFixture() throws -> Fixture {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let suiteName = "DailyDigestModelTests-\(UUID().uuidString)"
         let defaults = try #require(UserDefaults(suiteName: suiteName))

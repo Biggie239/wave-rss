@@ -220,7 +220,7 @@ struct SearchManagerSnapshotTests {
         )]
     ) throws -> E2EFixture {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         let context = ModelContext(container)
 

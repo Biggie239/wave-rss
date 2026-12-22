@@ -16,7 +16,8 @@ enum AppIntentDonation {
     static func donateMarkAsRead(
         articleID: UUID,
         title: String,
-        feedName: String
+        feedName: String,
+        link: URL?
     ) {
         let intent = MarkAsReadIntent()
         intent.article = ArticleEntity(
@@ -25,7 +26,8 @@ enum AppIntentDonation {
                 title: title,
                 feedName: feedName,
                 isRead: true,
-                isReadLater: false
+                isReadLater: false,
+                link: ArticleSnapshot.shareableLink(link)
             )
         )
         let dialogText = String(localized: "\(title.localizedQuoted()) als gelesen markiert.")
@@ -42,7 +44,8 @@ enum AppIntentDonation {
         articleID: UUID,
         title: String,
         feedName: String,
-        isRead: Bool
+        isRead: Bool,
+        link: URL?
     ) {
         let intent = SaveArticleIntent()
         intent.article = ArticleEntity(
@@ -51,7 +54,8 @@ enum AppIntentDonation {
                 title: title,
                 feedName: feedName,
                 isRead: isRead,
-                isReadLater: true
+                isReadLater: true,
+                link: ArticleSnapshot.shareableLink(link)
             )
         )
         let dialogText = String(localized: "\(title.localizedQuoted()) für später gespeichert.")

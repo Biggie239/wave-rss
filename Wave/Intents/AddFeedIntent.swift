@@ -21,10 +21,17 @@ import AppIntents
 struct AddFeedIntent: AppIntent {
 
     static let title: LocalizedStringResource = "Feed hinzufügen"
-    static let description = IntentDescription("Fügt einen RSS-Feed per URL hinzu.")
+    static let description = IntentDescription(
+        "Abonniert in Wave einen RSS- oder Atom-Feed über seine Internetadresse. Ist er schon abonniert, bleibt es bei einem Abo. Ob die Adresse ein gültiger Feed ist, zeigt sich erst beim nächsten Aktualisieren; dann erscheinen auch seine Artikel.",
+        searchKeywords: ["abonnieren", "Quelle hinzufügen", "RSS"]
+    )
 
-    @Parameter(title: "Feed-URL")
+    @Parameter(title: "Feed-URL", description: "Die Internetadresse des Feeds, beginnend mit https://.")
     var url: URL
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("Feed \(\.$url) hinzufügen")
+    }
 
     @Dependency
     var store: CurrentContainerArticleStore

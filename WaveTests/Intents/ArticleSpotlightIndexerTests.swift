@@ -133,6 +133,24 @@ struct ArticleSpotlightIndexerTests {
         #expect(await index.indexedFeedNames == ["Renamed"])
     }
 
+    /// The entity carries the link, so a changed link is indexed again (B-107).
+    @Test func aChangedLinkIsIndexedAgain() async {
+        let store = ScriptedStore(saved: [saved])
+        let index = RecordingIndex()
+        let indexer = ArticleSpotlightIndexer(store: store, index: index, settings: RecordedSettings())
+        await indexer.sync()
+
+        await store.setSaved([
+            ArticleSnapshot(
+                id: saved.id, title: saved.title, feedName: saved.feedName, isRead: false, isReadLater: true,
+                link: URL(string: "https://example.com/moved")
+            ),
+        ])
+        await indexer.sync()
+
+        #expect(await index.replaceCount == 2)
+    }
+
     @Test func switchingOffEmptiesTheIndex() async {
         let index = RecordingIndex()
         let settings = RecordedSettings()
@@ -213,6 +231,23 @@ struct ArticleSpotlightIndexerTests {
         await indexer.sync()
 
         #expect(await index.replaceCount == 0)
+    }
+
+    @Test func isolatedLaunchLeavesIndexAndCleanupMarkerUntouched() async {
+        let settings = RecordedSettings(isEnabled: true, needsCleanup: true)
+        let index = RecordingIndex()
+        let indexer = ArticleSpotlightIndexer(
+            store: ScriptedStore(saved: [saved]),
+            index: index,
+            settings: settings,
+            isIsolatedLaunch: { true }
+        )
+
+        await indexer.sync()
+
+        #expect(await index.replaceCount == 0)
+        #expect(await index.removeCount == 0)
+        #expect(settings.needsCleanup)
     }
 
     @MainActor

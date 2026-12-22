@@ -63,37 +63,12 @@ final class DemoSeeder {
 
         // Never touch the account when the seed refused (iCloud sync on).
         if case .seeded = outcome, ProcessInfo.processInfo.arguments.contains(skipOnboardingArgument) {
-            let skipped = completeOnboardingAsGuest(in: ModelContext(container))
-            print("[DemoSeeder] skip onboarding: \(skipped ? "done" : "failed")")
-        }
-    }
-
-    /// Finishes onboarding through the real account path: primary user via
-    /// `AccountManager`, name via `updateProfile`, then the same flag
-    /// `CompletionScreen` sets. Only a guest created here gets the demo
-    /// name; an existing user keeps name, picture and Apple link (a
-    /// half-finished onboarding is only marked done). No categories are
-    /// seeded.
-    @discardableResult
-    static func completeOnboardingAsGuest(
-        in context: ModelContext,
-        displayName: String = demoDisplayName
-    ) -> Bool {
-        do {
-            let manager = AccountManager(modelContext: context)
-            let existing = try manager.loadPrimaryUser()
-            if existing?.hasCompletedOnboarding == true { return true }
-            let user = try existing ?? manager.loadOrCreatePrimaryUser()
-            if existing == nil {
-                try manager.updateProfile(name: displayName, imageData: nil)
-            }
-            user.hasCompletedOnboarding = true
-            try context.save()
-            return true
-        } catch {
-            context.rollback()
-            print("[DemoSeeder] could not finish onboarding: \(error)")
-            return false
+            let skipOutcome = DebugOnboarding.completeAsGuest(
+                displayName: demoDisplayName,
+                defaults: .standard,
+                in: ModelContext(container)
+            )
+            print("[DemoSeeder] skip onboarding: \(skipOutcome)")
         }
     }
 

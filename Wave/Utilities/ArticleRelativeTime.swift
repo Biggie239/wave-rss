@@ -27,10 +27,17 @@ enum ArticleRelativeTime {
     private static func formatter(for locale: Locale) -> RelativeDateTimeFormatter {
         if let cached = formatters[locale.identifier] { return cached }
         let formatter = RelativeDateTimeFormatter()
-        formatter.locale = locale
+        formatter.locale = wordingLocale(for: locale)
         formatter.unitsStyle = .short
         formatter.dateTimeStyle = .numeric
         formatters[locale.identifier] = formatter
         return formatter
+    }
+
+    /// US English abbreviates with a period ("18 min. ago"), which clashes
+    /// with the reading time next to it ("4 min"). British English writes the
+    /// same words without one, so every English region uses that form.
+    private static func wordingLocale(for locale: Locale) -> Locale {
+        locale.language.languageCode == .english ? Locale(identifier: "en_GB") : locale
     }
 }

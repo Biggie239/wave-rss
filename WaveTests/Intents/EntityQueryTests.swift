@@ -56,6 +56,20 @@ struct EntityQueryTests {
         #expect(entity.title == "Swift Concurrency")
         #expect(entity.feedName == "Swift Blog")
         #expect(entity.isRead)
+        #expect(!entity.isReadLater)
+    }
+
+    /// Siri reads "Saved for Later" to tell saved articles apart (B-075).
+    @Test func articleEntityCarriesTheReadLaterFlag() {
+        let snapshot = ArticleSnapshot(
+            id: UUID(),
+            title: "Later",
+            feedName: "Blog",
+            isRead: false,
+            isReadLater: true
+        )
+
+        #expect(ArticleEntity(snapshot).isReadLater)
     }
 
     // MARK: - ArticleEntityQuery.resolveEntities

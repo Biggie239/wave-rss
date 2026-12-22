@@ -76,17 +76,13 @@ struct ModelContainerFactoryTests {
         ])
         let cloudSchema = Schema([RSSFeed.self, Folder.self, SyncedProfile.self])
         let localSchema = Schema([Article.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self, FeedLocalState.self])
-        let cloudConfiguration = ModelConfiguration(
+        let cloudConfiguration = TestStores.configuration(
             "FactoryCloud-\(UUID().uuidString)",
-            schema: cloudSchema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: cloudSchema
         )
-        let localConfiguration = ModelConfiguration(
+        let localConfiguration = TestStores.configuration(
             "FactoryLocal-\(UUID().uuidString)",
-            schema: localSchema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: localSchema
         )
         return try ModelContainer(for: schema, configurations: [cloudConfiguration, localConfiguration])
     }

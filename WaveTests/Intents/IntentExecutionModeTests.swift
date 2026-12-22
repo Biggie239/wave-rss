@@ -19,5 +19,6 @@ struct IntentExecutionModeTests {
         #expect(SaveArticleIntent.supportedModes == .background)
         #expect(MarkAsReadIntent.supportedModes == .background)
         #expect(SummarizeArticleIntent.supportedModes == .background)
+        #expect(ArticleTitleAndLinkIntent.supportedModes == .background)
     }
 }

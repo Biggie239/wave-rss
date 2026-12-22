@@ -7,7 +7,7 @@ import SwiftData
 struct ArticleBatchSelectionTests {
     private func makeModelContext() throws -> ModelContext {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let modelContainer = try ModelContainer(for: schema, configurations: [config])
         return ModelContext(modelContainer)
     }

@@ -59,7 +59,7 @@ struct RecommendedFeedCard: View {
             }
         }
         .padding(12)
-        .frame(width: min(cardWidth, Self.maximumCardWidth), height: cardHeight)
+        .frame(width: min(cardWidth, Self.maximumCardWidth), height: cardHeight, alignment: .topLeading)
         .background(
             RoundedRectangle(cornerRadius: DesignTokens.CornerRadius.md, style: .continuous)
                 .fill(theme.codeBackground)

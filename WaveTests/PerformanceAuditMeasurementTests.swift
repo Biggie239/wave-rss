@@ -36,7 +36,7 @@ final class PerformanceAuditMeasurementTests: XCTestCase {
     override func setUpWithError() throws {
         try super.setUpWithError()
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         container = try ModelContainer(for: schema, configurations: [config])
         context = ModelContext(container)
 

@@ -23,11 +23,9 @@ struct ArticleListInMemoryOrderingTests {
     }
 
     @Test @MainActor func folderListDeliversOnlyTheFolderNewestFirstWithBodyOnDemand() throws {
-        let configuration = ModelConfiguration(
+        let configuration = TestStores.configuration(
             "Tests-FolderList-\(UUID().uuidString)",
-            schema: Schema([Article.self]),
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: Schema([Article.self])
         )
         let container = try ModelContainer(for: Article.self, configurations: configuration)
         let context = ModelContext(container)

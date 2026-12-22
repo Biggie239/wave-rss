@@ -157,7 +157,8 @@ class FeedManager {
                 articleID: article.id,
                 title: article.title,
                 feedName: feedTitle(for: article.feedID),
-                isRead: article.isRead
+                isRead: article.isRead,
+                link: article.url
             )
         }
     }

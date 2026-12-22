@@ -65,7 +65,7 @@ struct ReviewPromptCoordinatorTests {
     private let now = Date(timeIntervalSince1970: 1_800_000_000)
 
     init() throws {
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         container = try ModelContainer(for: ReadingStats.self, configurations: config)
         let suite = "ReviewPromptCoordinatorTests.\(UUID().uuidString)"
         defaults = try #require(UserDefaults(suiteName: suite))

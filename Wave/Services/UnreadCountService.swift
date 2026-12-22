@@ -167,7 +167,8 @@ final class UnreadCountService {
         AppIntentDonation.donateMarkAsRead(
             articleID: article.id,
             title: article.title,
-            feedName: feedName
+            feedName: feedName,
+            link: article.url
         )
     }
 

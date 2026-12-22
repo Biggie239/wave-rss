@@ -19,6 +19,7 @@ enum SidebarItem: Hashable {
 struct iPadContentView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(\.layoutContinuity) private var layoutContinuity
+    @Environment(DailyDigestPresentation.self) private var dailyDigestPresentation: DailyDigestPresentation?
     private let routeCenter = IntentRouteCenter.shared
     @AppStorage(Constants.UserDefaultsKeys.iPadColumnLayoutMode)
     private var columnLayoutMode: IPadColumnLayoutMode = .threeColumn
@@ -73,14 +74,19 @@ struct iPadContentView: View {
             }
         }
         .navigationSplitViewStyle(.balanced)
-        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { columns.splitWidth = $0 }
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: {
+            columns.splitWidth = $0
+            fitSidebarOnOlderSystems()
+        }
         .onChange(of: articleSelection.listPicks) { _, _ in
             guard usesThreeColumnLayout else { return }
             columns.articlePickedFromList()
+            fitSidebarOnOlderSystems()
         }
         .onAppear {
             syncLiveWidthsFromStorage()
             applyLayoutContinuityIfNeeded()
+            fitSidebarOnOlderSystems()
         }
         .onChange(of: sidebarColumnWidth) { _, _ in
             liveSidebarWidth = IPadColumnWidthPreferences.clampSidebar(sidebarColumnWidth)
@@ -103,9 +109,13 @@ struct iPadContentView: View {
             detailPath = NavigationPath()
             if newMode == .threeColumn {
                 columns.columnVisibility = .all
+                fitSidebarOnOlderSystems()
             }
         }
         .onChange(of: routeCenter.pendingArticleRoute, initial: true) { _, _ in
+            attemptIPadArticleRouteClaim()
+        }
+        .onChange(of: dailyDigestPresentation?.dismissalCount) { _, _ in
             attemptIPadArticleRouteClaim()
         }
         .toolbar {
@@ -247,6 +257,18 @@ struct iPadContentView: View {
         }
     }
 
+    /// See `IPadColumnPresentation.fitSidebar`. Three columns only: with two,
+    /// there is no separate reader column to squeeze.
+    private func fitSidebarOnOlderSystems() {
+        if #available(iOS 26.0, *) { return }
+        guard usesThreeColumnLayout else { return }
+        columns.fitSidebar(
+            containerWidth: columns.splitWidth,
+            sidebarWidth: liveSidebarWidth,
+            listWidth: liveContentWidth
+        )
+    }
+
     private func syncLiveWidthsFromStorage() {
         liveSidebarWidth = IPadColumnWidthPreferences.clampSidebar(sidebarColumnWidth)
         liveContentWidth = IPadColumnWidthPreferences.clampContent(contentColumnWidth)
@@ -293,6 +315,11 @@ struct iPadContentView: View {
     }
 
     private func handleArticleRoute(_ route: ArticleRoute) {
+        if let dailyDigestPresentation, dailyDigestPresentation.holdsBack(
+            route,
+            in: routeCenter,
+            coveredArticleID: layoutContinuity?.openArticleID
+        ) { return }
         guard IntentRouteCenter.shouldNavigate(route: route, visibleArticleIDs: routeCenter.visibleArticleIDs) else {
             routeCenter.finishOpenRoute(route)
             Logger.intents.info("iPadContentView: article \(route.articleID, privacy: .public) already visible — skipping navigation")
@@ -317,13 +344,30 @@ struct iPadContentView: View {
                 selection: articleSelection,
                 readingInsights: readingInsights
             )
-            columns.columnVisibility = .all
+            // Otherwise the columns stay as they are. Forcing `.all` slid the
+            // sidebar over the content on an unfolded iPhone Duo (B-104).
+            fitSidebarOnOlderSystems()
         } else {
             // Two-column: push on the detail stack (pre-F-008). Do not change
             // sidebar — that would clear detailPath via onChange.
             detailPath.append(article)
         }
         routeCenter.finishOpenRoute(route)
+    }
+}
+
+// MARK: - Sidebar Folder Icon
+
+/// Folder symbol in the folder's own colour, as in the feeds list. Only the
+/// solid accent highlight replaces it with the row's contrasting foreground;
+/// on the pale highlight the colour stays.
+private struct SidebarFolderIcon: View {
+    let color: Color
+    @Environment(\.backgroundProminence) private var backgroundProminence
+
+    var body: some View {
+        Image(systemName: "folder.fill")
+            .foregroundStyle(backgroundProminence == .increased ? AnyShapeStyle(.primary) : AnyShapeStyle(color))
     }
 }
 
@@ -378,9 +422,11 @@ struct iPadSidebarView: View {
                             }
                         } label: {
                             folderLabel(folder)
-                                .tag(SidebarItem.folder(folder.id))
                                 .hoverEffect(.highlight)
                         }
+                        // On the group, not its label: there the tag is
+                        // ignored and a tap only expands the folder (B-101).
+                        .tag(SidebarItem.folder(folder.id))
                         .dropDestination(for: String.self) { items, _ in
                             handleDropOnFolder(items: items, folder: folder)
                         } isTargeted: { isTargeted in
@@ -489,13 +535,14 @@ struct iPadSidebarView: View {
     // MARK: - Folder Label
 
     private func folderLabel(_ folder: Folder) -> some View {
-        HStack {
-            Label(folder.name, systemImage: "folder.fill")
-                .foregroundStyle(
-                    folderDropTargetID == folder.id
-                    ? Color.accentColor
-                    : .primary
-                )
+        let isDropTarget = folderDropTargetID == folder.id
+        return HStack {
+            Label {
+                Text(folder.name)
+                    .foregroundStyle(isDropTarget ? Color.accentColor : .primary)
+            } icon: {
+                SidebarFolderIcon(color: isDropTarget ? .accentColor : Color(hex: folder.colorHex))
+            }
             Spacer()
             let folderUnread = FeedLocalUnread.folderSum(folder, counts: unreadCounts)
             if folderUnread > 0 {

@@ -44,6 +44,7 @@ struct ContentView: View {
     @State private var hingePhase = DuoHingePhase.unavailable
     @State private var layoutContinuity = LayoutContinuityStore()
     @State private var addFeedPresentation = AddFeedPresentation()
+    @State private var dailyDigestPresentation = DailyDigestPresentation()
     @State private var scrollToTopTrigger = UUID()
     @State private var savedScrollToTopTrigger = UUID()
     @State private var homePath = NavigationPath()
@@ -175,6 +176,9 @@ struct ContentView: View {
                 // Finished (or adopted) onboarding drops the draft so a later
                 // local reset starts on the first page again.
                 if !isOnboarding { onboardingSession.reset() }
+                // The digest no longer goes away with Home, so it must not
+                // stay open over a fresh onboarding.
+                if isOnboarding { dailyDigestPresentation.isPresented = false }
             }
             .onAppear {
                 BadgeManager.shared.updateAppBadge(totalUnread: FeedLocalUnread.total(in: modelContext))
@@ -193,8 +197,20 @@ struct ContentView: View {
                     .zIndex(100)
             }
         }
+        // Above the shell swap, and inside the environment set below.
+        .fullScreenCover(
+            isPresented: $dailyDigestPresentation.isPresented,
+            onDismiss: { dailyDigestPresentation.didDismiss(routeCenter: routeCenter) }
+        ) {
+            DailyDigestView()
+                // Its readers survive the fold with the cover. Reported to the
+                // store, they would also be restored on Home beneath it.
+                .environment(\.layoutContinuity, nil)
+                .onAppear { dailyDigestPresentation.didAppear() }
+        }
         .environment(\.layoutContinuity, layoutContinuity)
         .environment(addFeedPresentation)
+        .environment(dailyDigestPresentation)
         .saveFailureAlert(saveFailures)
         .alert(
             "Gespeicherte Daten nicht lesbar",
@@ -234,6 +250,9 @@ struct ContentView: View {
         }
         .onGeometryChange(for: Bool.self, of: Self.windowIsLandscape) { isLandscape = $0 }
         .onChange(of: routeCenter.pendingArticleRoute, initial: true) { _, _ in
+            attemptIPhoneArticleRouteClaim()
+        }
+        .onChange(of: dailyDigestPresentation.dismissalCount) { _, _ in
             attemptIPhoneArticleRouteClaim()
         }
         .onChange(of: shellSnapshot) { oldSnapshot, newSnapshot in
@@ -320,6 +339,11 @@ struct ContentView: View {
     }
 
     private func handleArticleRoute(_ route: ArticleRoute) {
+        if dailyDigestPresentation.holdsBack(
+            route,
+            in: routeCenter,
+            coveredArticleID: layoutContinuity.openArticleID
+        ) { return }
         // If the target article is already visible in any open ReaderView
         // (including other scenes), skip the NavigationPath.append — it would
         // push a duplicate view. The existing ReaderView's .onChange observer

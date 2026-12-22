@@ -65,6 +65,19 @@ enum IPadColumnOverlayPolicy {
         columnsOverlayDetail ? .detailOnly : current
     }
 
+    /// Narrowest reader that is still comfortable: the width of a small iPhone.
+    nonisolated static let minimumReaderWidth: CGFloat = 320
+
+    /// Whether the reader keeps a readable width beside sidebar and list.
+    /// An unknown container (not measured yet) counts as wide enough.
+    nonisolated static func readerFitsBesideAllColumns(
+        containerWidth: CGFloat,
+        sidebarWidth: CGFloat,
+        listWidth: CGFloat
+    ) -> Bool {
+        containerWidth <= 0 || containerWidth - sidebarWidth - listWidth >= minimumReaderWidth
+    }
+
     /// With the reader alone on screen it needs its own way back to the list:
     /// the hero reader hides the navigation bar and with it the system toggle.
     nonisolated static func readerNeedsListReveal(_ visibility: NavigationSplitViewVisibility) -> Bool {
@@ -83,6 +96,24 @@ final class IPadColumnPresentation {
     /// a width change alone must never rebuild or re-decide anything.
     @ObservationIgnored var splitWidth: CGFloat = 0
     @ObservationIgnored var detailWidth: CGFloat = 0
+
+    /// iOS 18 squeezes all three columns into any width and leaves the reader
+    /// a cut-off strip in portrait (B-106). iOS 26 and later hide the sidebar
+    /// themselves, so they never need this. Only hides: turning the iPad to
+    /// landscape brings the sidebar back on iOS 18 without our help.
+    ///
+    /// Call when the window width changes and when an article opens, not for
+    /// every layout pass: the user must be able to open the sidebar anyway.
+    func fitSidebar(containerWidth: CGFloat, sidebarWidth: CGFloat, listWidth: CGFloat) {
+        let fits = IPadColumnOverlayPolicy.readerFitsBesideAllColumns(
+            containerWidth: containerWidth,
+            sidebarWidth: sidebarWidth,
+            listWidth: listWidth
+        )
+        if !fits, columnVisibility == .all {
+            columnVisibility = .doubleColumn
+        }
+    }
 
     var readerNeedsListReveal: Bool {
         IPadColumnOverlayPolicy.readerNeedsListReveal(columnVisibility)

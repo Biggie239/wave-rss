@@ -184,7 +184,8 @@ actor SwiftDataArticleStore {
             title: article.title,
             feedName: feedName,
             isRead: article.isRead,
-            isReadLater: article.isReadLater
+            isReadLater: article.isReadLater,
+            link: ArticleSnapshot.shareableLink(article.url)
         )
     }
 }

@@ -210,6 +210,65 @@ final class AddFeedPresentation {
     nonisolated deinit {}
 }
 
+/// Scene-owned presentation of the Daily Digest (B-100). Same reason as
+/// `AddFeedPresentation`: presented by a Home screen, it was dismissed
+/// together with that shell when the iPhone Duo was folded or unfolded.
+///
+/// Because the cover outlives the shells, nothing may navigate beneath it:
+/// an article opened there is invisible and lost with the next fold.
+@MainActor
+@Observable
+final class DailyDigestPresentation {
+    var isPresented = false
+    /// Counts completed dismissals. Whichever Home is mounted by then
+    /// refreshes its list, not necessarily the one that opened the digest.
+    private(set) var dismissalCount = 0
+    /// From the cover's first appearance until its dismissal has finished.
+    /// `isPresented` already turns `false` when the closing animation starts.
+    @ObservationIgnored private var coversShell = false
+    /// The latest route this window claimed and is holding back.
+    @ObservationIgnored private var waitingRoute: ArticleRoute?
+
+    func didAppear() {
+        coversShell = true
+    }
+
+    /// Asks whether a claimed route has to wait, and closes the digest for it.
+    ///
+    /// While this returns `true` the route stays pending. Both shells try the
+    /// claim again once `dismissalCount` changes. A reader inside the open
+    /// digest that already shows the article keeps the digest open.
+    ///
+    /// - Parameter coveredArticleID: the article open beneath the digest. It
+    ///   counts as visible, but the user cannot see it.
+    func holdsBack(_ route: ArticleRoute, in routeCenter: IntentRouteCenter, coveredArticleID: UUID?) -> Bool {
+        if isPresented {
+            let opensElsewhere = coveredArticleID == route.articleID
+                || IntentRouteCenter.shouldNavigate(route: route, visibleArticleIDs: routeCenter.visibleArticleIDs)
+            guard opensElsewhere else { return false }
+            isPresented = false
+        }
+        // Never on screen means no dismissal will be reported: do not wait.
+        guard coversShell else { return false }
+        waitingRoute = route
+        routeCenter.holdBackClaimedRoute()
+        return true
+    }
+
+    /// Re-arms the claim before the count changes, so whichever shell is
+    /// mounted by then can take the route over.
+    func didDismiss(routeCenter: IntentRouteCenter) {
+        coversShell = false
+        if let waitingRoute, routeCenter.pendingArticleRoute == waitingRoute {
+            routeCenter.rearmNavigationClaimIfPending()
+        }
+        waitingRoute = nil
+        dismissalCount += 1
+    }
+
+    nonisolated deinit {}
+}
+
 /// Pure helpers for continuity decisions (unit-tested).
 enum LayoutContinuityPolicy {
     /// Reader-first: a pending article ID is enough to open the reader in the

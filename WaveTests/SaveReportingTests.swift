@@ -105,7 +105,7 @@ struct SaveReportingTests {
     }
 
     @Test func deletingAFeedRemovesItsArticlesAndCounterOnly() throws {
-        let container = try ModelContainerFactory.makeModelContainer(inMemory: true)
+        let container = try ModelContainerFactory.makeModelContainer(storeDirectory: TestStores.newDirectory())
         let context = container.mainContext
         let feed = RSSFeed(title: "Gone", url: URL(string: "https://example.org/feed")!)
         context.insert(feed)

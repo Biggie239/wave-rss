@@ -109,6 +109,15 @@ enum ModelContainerFactory {
     /// `recoverUnreadableStore` instead of crashing on every launch.
     @MainActor
     private static func buildWithFallback() -> ModelContainer {
+        #if DEBUG
+        if UITestLaunchOptions.isIsolatedInMemoryLaunch() {
+            do {
+                return try makeModelContainer(inMemory: true)
+            } catch {
+                fatalError("Could not build in-memory UI test container: \(error)")
+            }
+        }
+        #endif
         do {
             return try makeModelContainer()
         } catch {

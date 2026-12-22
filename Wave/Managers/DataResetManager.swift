@@ -134,10 +134,20 @@ enum DataResetManager {
     ) {
         let pendingKey = Constants.UserDefaultsKeys.pendingLocalDataWipe
         guard defaults.bool(forKey: pendingKey) else { return }
-        // In-memory last resort (B-077): wiping it would delete nothing yet
-        // clear the marker, and the real data would reappear later. Keep the
-        // marker until a launch opens the stores on disk.
-        guard isPersistentContainer ?? !ModelContainerFactory.isRunningInMemory else { return }
+        // In-memory last resort (B-077) or isolated DEBUG UI-test launch: wiping it
+        // would delete nothing on disk yet clear the marker, and the real data would
+        // reappear later. Keep the marker until a launch opens the stores on disk.
+        let persistent: Bool
+        if let isPersistentContainer {
+            persistent = isPersistentContainer
+        } else {
+            #if DEBUG
+            persistent = !ModelContainerFactory.isRunningInMemory && !UITestLaunchOptions.isIsolatedInMemoryLaunch()
+            #else
+            persistent = !ModelContainerFactory.isRunningInMemory
+            #endif
+        }
+        guard persistent else { return }
 
         // Defense: never wipe feeds while the process still thinks sync
         // is on — that would schedule CloudKit deletes.

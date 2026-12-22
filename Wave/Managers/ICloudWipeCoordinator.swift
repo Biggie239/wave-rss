@@ -58,8 +58,20 @@ enum ICloudWipeCoordinator {
         defaults: UserDefaults = .standard,
         runtime: AppContainerProviding,
         exportWaiter: any CloudKitExportWaiting = PersistentCloudKitExportWaiter(),
-        timeoutNanoseconds: UInt64 = PersistentCloudKitExportWaiter.defaultTimeoutNanoseconds
+        timeoutNanoseconds: UInt64 = PersistentCloudKitExportWaiter.defaultTimeoutNanoseconds,
+        isIsolatedLaunch: Bool? = nil
     ) async {
+        let isolated: Bool
+        if let isIsolatedLaunch {
+            isolated = isIsolatedLaunch
+        } else {
+            #if DEBUG
+            isolated = UITestLaunchOptions.isIsolatedInMemoryLaunch()
+            #else
+            isolated = false
+            #endif
+        }
+        guard !isolated else { return }
         guard defaults.bool(forKey: Constants.UserDefaultsKeys.pendingICloudDeleteExport) else {
             return
         }

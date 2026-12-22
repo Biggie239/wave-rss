@@ -107,7 +107,7 @@ struct ArticleStoreTests {
 
     private func makeInMemoryContainer() throws -> ModelContainer {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         return try ModelContainer(for: schema, configurations: [config])
     }
 
@@ -179,6 +179,17 @@ struct ArticleStoreTests {
 
         #expect(Set(snapshots.map(\.id)) == Set([seeded.readID, seeded.newestUnreadID]))
         #expect(snapshots.allSatisfy { $0.feedName == "Example Feed" })
+    }
+
+    /// Siri passes the article on by its web link (B-107).
+    @Test func swiftDataSnapshotsCarryTheArticleLink() async throws {
+        let seeded = try seedCorpus()
+        let store = SwiftDataArticleStore(modelContainer: seeded.container)
+
+        let snapshots = try await store.articles(ids: [seeded.newestUnreadID])
+
+        let link = try #require(snapshots.first?.link)
+        #expect(link.host() == "example.com")
     }
 
     @Test func swiftDataFeedsIdsBatchesAndSkipsUnknown() async throws {

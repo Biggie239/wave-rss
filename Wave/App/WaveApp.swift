@@ -23,13 +23,25 @@ struct WaveApp: App {
     @State private var onboardingSession = OnboardingSession()
     @State private var pendingFeedImport: PendingFeedImport?
     private let isRunningTests = Constants.Runtime.isRunningTests
+    private let isIsolatedUITestLaunch: Bool
+    private var skipPersistentSideEffects: Bool { isRunningTests || isIsolatedUITestLaunch }
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
         // Configure Firebase
         // FirebaseApp.configure() // Uncomment when Firebase SDK is added
 
-        SyncMigrationManager.performStartupMigrationIfNeeded()
+        let runningTests = Constants.Runtime.isRunningTests
+        #if DEBUG
+        let isolatedUITestLaunch = UITestLaunchOptions.isIsolatedInMemoryLaunch(isRunningTests: runningTests)
+        #else
+        let isolatedUITestLaunch = false
+        #endif
+        self.isIsolatedUITestLaunch = isolatedUITestLaunch
+
+        if !isolatedUITestLaunch {
+            SyncMigrationManager.performStartupMigrationIfNeeded()
+        }
 
         // Configure URL cache for better image and feed caching
         // 50MB memory, 200MB disk
@@ -38,10 +50,12 @@ struct WaveApp: App {
             diskCapacity: Constants.URLCacheSize.diskCapacity
         )
 
-        // UserDefaults-only policy must land before the first container:
-        // pending wipe and an explicit Apple-unlink both need CloudKit off,
-        // otherwise this process opens a CloudKit stack against a local policy.
-        SyncPolicyLaunch.prepareDefaultsBeforeContainer()
+        if !isolatedUITestLaunch {
+            // UserDefaults-only policy must land before the first container:
+            // pending wipe and an explicit Apple-unlink both need CloudKit off,
+            // otherwise this process opens a CloudKit stack against a local policy.
+            SyncPolicyLaunch.prepareDefaultsBeforeContainer()
+        }
 
         // Shared process-wide container — App Intents resolve the same
         // instance via ModelContainerFactory.current, so app and intents
@@ -49,9 +63,11 @@ struct WaveApp: App {
         let initialContainer = ModelContainerFactory.current
         _appContainerRuntime = State(initialValue: AppContainerRuntime(initialContainer: initialContainer))
 
-        if !isRunningTests {
-            DataResetManager.performPendingLocalWipeIfNeeded(container: initialContainer)
-            applyAppleLinkedSyncPolicyMigration(using: initialContainer)
+        if !runningTests {
+            if !isolatedUITestLaunch {
+                DataResetManager.performPendingLocalWipeIfNeeded(container: initialContainer)
+                applyAppleLinkedSyncPolicyMigration(using: initialContainer)
+            }
             #if DEBUG
             if ProcessInfo.processInfo.arguments.contains("WAVE_PERF_SEED") {
                 let seederContext = ModelContext(initialContainer)
@@ -63,6 +79,7 @@ struct WaveApp: App {
             if ProcessInfo.processInfo.arguments.contains(DemoSeeder.launchArgument) {
                 DemoSeeder.runFromLaunch(container: initialContainer)
             }
+            UITestLaunchOptions.runFromLaunch(container: initialContainer)
             #endif
         }
 
@@ -78,8 +95,8 @@ struct WaveApp: App {
         let intentSummarizer = CurrentContainerArticleSummarizer()
         AppDependencyManager.shared.add(dependency: intentSummarizer)
 
-        // Skip app lifecycle side effects during unit tests.
-        if !isRunningTests {
+        // Skip app lifecycle side effects during unit tests and isolated UI-test launches.
+        if !runningTests && !isolatedUITestLaunch {
             BackgroundRefreshManager.shared.registerBackgroundTasks()
             PerformanceSignpost.beginColdLaunch()
         }
@@ -109,6 +126,8 @@ struct WaveApp: App {
                 )
             )
                 .id(appContainerRuntime.generation)
+                // Hot Reload für Agenten: nur DEBUG im iOS-Simulator mit dem Startwerkzeug, sonst wirkungslos.
+                .hotReloadHost()
                 .environment(appContainerRuntime)
                 .environment(onboardingSession)
                 .environment(iCloudMonitor)
@@ -120,12 +139,12 @@ struct WaveApp: App {
                     theme: $theme
                 ))
                 .onChange(of: scenePhase, initial: true) { _, phase in
-                    if phase != .inactive {
+                    if phase != .inactive && !skipPersistentSideEffects {
                         ArticleSpotlightIndexer.requestSync()
                     }
                 }
                 .onAppear {
-                    if !isRunningTests {
+                    if !skipPersistentSideEffects {
                         BackgroundRefreshManager.shared.scheduleNextRefresh()
                         // ATS hardening (Release2.0) makes plain-HTTP
                         // feed URLs fail. One-shot upgrade for every
@@ -147,7 +166,7 @@ struct WaveApp: App {
                     launchBackfillIfNeeded()
                 }
                 .task {
-                    guard !isRunningTests else { return }
+                    guard !skipPersistentSideEffects else { return }
                     await ICloudWipeCoordinator.completePendingExportIfNeeded(
                         runtime: appContainerRuntime
                     )
@@ -179,7 +198,7 @@ struct WaveApp: App {
     /// `BackfillExecutor`, which owns its own non-main `ModelContext`, so
     /// the SwiftData fetch + dedup loop never touches the MainActor.
     private func launchBackfillIfNeeded() {
-        guard !isRunningTests else { return }
+        guard !skipPersistentSideEffects else { return }
         let shouldLaunch = WaveApp.backfillLaunched.withLock { didLaunch in
             if didLaunch { return false }
             didLaunch = true

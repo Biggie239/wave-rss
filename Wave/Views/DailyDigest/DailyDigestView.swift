@@ -59,6 +59,7 @@ struct DailyDigestView: View {
                         DigestPage(edition: edition, model: model, metrics: metrics, fontFamily: fontFamily) {
                             model.markAllAsRead(context: modelContext)
                         }
+                        .accessibilityIdentifier("dailyDigest.page")
                         .ignoresSafeArea(edges: coverRunsBeneathBar ? .top : [])
                         // A new edition starts at its masthead.
                         .id(edition.createdAt)
@@ -70,6 +71,7 @@ struct DailyDigestView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Button("Schließen", systemImage: "xmark") { dismiss() }
+                        .accessibilityIdentifier("dailyDigest.closeButton")
                 }
                 ToolbarItem(placement: .principal) {
                     DigestSourceMenu(

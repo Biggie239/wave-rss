@@ -13,18 +13,14 @@ struct AppContainerRuntimeTests {
         let cloudSchema = Schema([RSSFeed.self, Folder.self, SyncedProfile.self])
         let localSchema = Schema([Article.self, User.self, ReadingProgress.self, FeedLocalState.self])
 
-        let cloudConfiguration = ModelConfiguration(
+        let cloudConfiguration = TestStores.configuration(
             "RuntimeCloud-\(UUID().uuidString)",
-            schema: cloudSchema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: cloudSchema
         )
 
-        let localConfiguration = ModelConfiguration(
+        let localConfiguration = TestStores.configuration(
             "RuntimeLocal-\(UUID().uuidString)",
-            schema: localSchema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: localSchema
         )
 
         return try ModelContainer(for: schema, configurations: [cloudConfiguration, localConfiguration])

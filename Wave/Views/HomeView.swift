@@ -138,7 +138,7 @@ struct HomeView: View {
     @State private var refreshToastMessage: String = String(localized: "Aktualisiert")
     @State private var refreshToastIsError = false
     @State private var selectedSourceFilter: HomeSourceFilter = .all
-    @State private var showsDailyDigest = false
+    @Environment(DailyDigestPresentation.self) private var dailyDigestPresentation: DailyDigestPresentation?
     @AppStorage(Constants.UserDefaultsKeys.readerFontFamily) private var fontFamily: ReaderFontFamily = .sfPro
     @AppStorage(Constants.UserDefaultsKeys.articleListDensity) private var density: ArticleListDensity = .comfortable
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
@@ -281,18 +281,20 @@ struct HomeView: View {
     private func dailyDigestButton(barGlyph: Bool = false) -> some View {
         if barGlyph {
             Button(String(localized: "Daily Digest"), systemImage: "newspaper") {
-                showsDailyDigest = true
+                dailyDigestPresentation?.isPresented = true
             }
+            .accessibilityIdentifier("home.dailyDigestButton")
         } else {
             Button {
-                showsDailyDigest = true
+                dailyDigestPresentation?.isPresented = true
             } label: {
                 Image(systemName: "newspaper")
                     .font(.title2)
-                    .foregroundStyle(.primary)
+                    .foregroundStyle(DesignTokens.Colors.accent)
             }
             .buttonStyle(.plain)
             .accessibilityLabel(String(localized: "Daily Digest"))
+            .accessibilityIdentifier("home.dailyDigestButton")
         }
     }
 
@@ -906,6 +908,7 @@ struct HomeView: View {
                     }
                 }
                 .listStyle(.plain)
+                .accessibilityIdentifier("home.root")
                 .scrollContentBackground(.hidden)
                 .modifier(SoftTopScrollEdgeEffect())
                 .contentMargins(.bottom, 80)
@@ -929,8 +932,8 @@ struct HomeView: View {
             }
         }
         .toolbarBackground(.hidden, for: .navigationBar)
-        .fullScreenCover(isPresented: $showsDailyDigest, onDismiss: syncAfterDailyDigest) {
-            DailyDigestView()
+        .onChange(of: dailyDigestPresentation?.dismissalCount) { _, _ in
+            syncAfterDailyDigest()
         }
         // Refresh success toast overlay
         .overlay(alignment: .top) {

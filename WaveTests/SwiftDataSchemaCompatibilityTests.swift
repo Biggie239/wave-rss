@@ -7,11 +7,9 @@ struct SwiftDataSchemaCompatibilityTests {
     @MainActor
     @Test func modelContainerAllowsDuplicateIDsWhenUniqueConstraintsRemoved() throws {
         let schema = Schema([User.self, RSSFeed.self, FeedLocalState.self, Article.self, Folder.self])
-        let configuration = ModelConfiguration(
+        let configuration = TestStores.configuration(
             "Tests",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: schema
         )
         let container = try ModelContainer(for: schema, configurations: [configuration])
         let context = ModelContext(container)
@@ -31,11 +29,9 @@ struct SwiftDataSchemaCompatibilityTests {
     @MainActor
     @Test func articleUsesFeedIDReference() throws {
         let schema = Schema([User.self, RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, ReadingProgress.self])
-        let configuration = ModelConfiguration(
+        let configuration = TestStores.configuration(
             "Tests-ArticleFeedID",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: schema
         )
         let container = try ModelContainer(for: schema, configurations: [configuration])
         let context = ModelContext(container)

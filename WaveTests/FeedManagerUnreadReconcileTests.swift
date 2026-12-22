@@ -15,7 +15,7 @@ struct FeedManagerUnreadReconcileTests {
 
     init() throws {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         modelContainer = try ModelContainer(for: schema, configurations: [config])
         modelContext = ModelContext(modelContainer)
         feedManager = FeedManager(modelContext: modelContext)

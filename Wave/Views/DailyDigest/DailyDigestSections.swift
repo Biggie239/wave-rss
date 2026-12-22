@@ -281,6 +281,7 @@ struct DigestCover: View {
                             startPoint: .top,
                             endPoint: .bottom
                         )
+                        .ignoresSafeArea(edges: .horizontal)
                     }
                 }
                 .frame(maxWidth: .infinity, minHeight: metrics.topInset + (metrics.isWide ? 500 : 520), alignment: .bottomLeading)
@@ -299,8 +300,10 @@ struct DigestCover: View {
                             endPoint: .bottom
                         )
                     }
+                    // Only the photo runs under the side bar that iPhone Duo
+                    // reserves for status and buttons; the text stays clear of it.
+                    .ignoresSafeArea(edges: .horizontal)
                 }
-                .clipped()
             }
             DigestMasthead(date: editionDate, onImage: true, metrics: metrics, fontFamily: fontFamily)
                 .padding(.top, metrics.topInset + 22)

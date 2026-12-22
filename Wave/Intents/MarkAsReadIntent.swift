@@ -14,10 +14,17 @@ import AppIntents
 struct MarkAsReadIntent: AppIntent {
 
     static let title: LocalizedStringResource = "Artikel als gelesen markieren"
-    static let description = IntentDescription("Markiert einen Artikel als gelesen.")
+    static let description = IntentDescription(
+        "Markiert einen Artikel in Wave als gelesen. Er zählt danach nicht mehr zu den ungelesenen Artikeln. War er ungelesen, entfernt Wave ihn dabei auch von der Liste „Später lesen“.",
+        searchKeywords: ["erledigt", "abhaken"]
+    )
 
-    @Parameter(title: "Artikel")
+    @Parameter(title: "Artikel", description: "Der Wave-Artikel, der als gelesen markiert wird.")
     var article: ArticleEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$article) als gelesen markieren")
+    }
 
     @Dependency
     var store: CurrentContainerArticleStore

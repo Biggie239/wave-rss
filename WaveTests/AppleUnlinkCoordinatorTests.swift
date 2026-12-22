@@ -15,7 +15,7 @@ struct AppleUnlinkCoordinatorTests {
             ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             SyncedProfile.self
         ])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         container = try ModelContainer(for: schema, configurations: [config])
         suiteName = "com.buildingvibes.wave.tests.AppleUnlinkCoordinator.\(UUID().uuidString)"
         UserDefaults().removePersistentDomain(forName: suiteName)

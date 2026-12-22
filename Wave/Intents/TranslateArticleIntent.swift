@@ -33,14 +33,21 @@ import OSLog
 struct TranslateArticleIntent: AppIntent {
 
     static let title: LocalizedStringResource = "Artikel übersetzen"
-    static let description = IntentDescription("Öffnet den Artikel in Wave und zeigt die Übersetzung an.")
+    static let description = IntentDescription(
+        "Öffnet einen Artikel in Wave und ruft dort die Übersetzungsansicht des Systems auf. Die App kommt dafür in den Vordergrund. Den übersetzten Text gibt diese Aktion nicht zurück.",
+        searchKeywords: ["Übersetzung", "in meine Sprache"]
+    )
     static let openAppWhenRun: Bool = true
 
     @available(iOS 26.0, *)
     static var supportedModes: IntentModes { .foreground }
 
-    @Parameter(title: "Artikel")
+    @Parameter(title: "Artikel", description: "Der Wave-Artikel, der in der Übersetzungsansicht geöffnet wird.")
     var article: ArticleEntity
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$article) übersetzen")
+    }
 
     // MARK: - perform
 

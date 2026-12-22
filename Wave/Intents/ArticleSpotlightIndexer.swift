@@ -60,18 +60,32 @@ actor ArticleSpotlightIndexer {
         let id: UUID
         let title: String
         let feedName: String
+        let link: URL?
     }
 
     private let store: any ArticleStore
     private let index: any SavedArticleIndex
     private let settings: any SpotlightSettings
+    private let isIsolatedLaunch: @Sendable () -> Bool
     private var indexedContent: Set<IndexedContent>?
     private var lastRun: Task<Void, Never>?
 
-    init(store: any ArticleStore, index: any SavedArticleIndex, settings: any SpotlightSettings) {
+    init(
+        store: any ArticleStore,
+        index: any SavedArticleIndex,
+        settings: any SpotlightSettings,
+        isIsolatedLaunch: @escaping @Sendable () -> Bool = {
+            #if DEBUG
+            UITestLaunchOptions.isIsolatedInMemoryLaunch()
+            #else
+            false
+            #endif
+        }
+    ) {
         self.store = store
         self.index = index
         self.settings = settings
+        self.isIsolatedLaunch = isIsolatedLaunch
     }
 
     /// Runs one at a time, so switching the feature off cannot be overtaken
@@ -87,6 +101,7 @@ actor ArticleSpotlightIndexer {
     }
 
     private func run() async {
+        guard !isIsolatedLaunch() else { return }
         do {
             if settings.needsCleanup {
                 try await index.removeAll()
@@ -98,7 +113,7 @@ actor ArticleSpotlightIndexer {
             // The fetch suspends, so the opt-out may have happened meanwhile.
             guard settings.isEnabled else { return try await emptyIndex() }
             let content = Set(saved.map {
-                IndexedContent(id: $0.id, title: $0.title, feedName: $0.feedName)
+                IndexedContent(id: $0.id, title: $0.title, feedName: $0.feedName, link: $0.link)
             })
             guard content != indexedContent else { return }
             try await index.replaceAll(with: saved.map(ArticleEntity.init))
@@ -119,6 +134,9 @@ actor ArticleSpotlightIndexer {
 extension ArticleSpotlightIndexer {
     nonisolated static func requestSync() {
         guard !Constants.Runtime.isRunningTests else { return }
+        #if DEBUG
+        guard !UITestLaunchOptions.isIsolatedInMemoryLaunch() else { return }
+        #endif
         Task { await shared.sync() }
     }
 
@@ -126,6 +144,9 @@ extension ArticleSpotlightIndexer {
     /// happens is repeated on the next sync, also after a relaunch.
     nonisolated static func requestRemoval() {
         guard !Constants.Runtime.isRunningTests else { return }
+        #if DEBUG
+        guard !UITestLaunchOptions.isIsolatedInMemoryLaunch() else { return }
+        #endif
         StandardSpotlightSettings().needsCleanup = true
         requestSync()
     }

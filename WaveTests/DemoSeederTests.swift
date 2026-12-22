@@ -9,11 +9,9 @@ struct DemoSeederTests {
 
     private func makeContext() throws -> ModelContext {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, ReadingProgress.self])
-        let configuration = ModelConfiguration(
+        let configuration = TestStores.configuration(
             "Tests-DemoSeeder-\(UUID().uuidString)",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: schema
         )
         let container = try ModelContainer(for: schema, configurations: [configuration])
         return ModelContext(container)
@@ -160,58 +158,6 @@ struct DemoSeederTests {
         }
     }
 
-    @Test func skipOnboardingFinishesAsGuestNamedAdaAndIsIdempotent() throws {
-        let schema = Schema([User.self])
-        let configuration = ModelConfiguration(
-            "Tests-DemoOnboarding-\(UUID().uuidString)",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
-        )
-        let context = ModelContext(try ModelContainer(for: schema, configurations: [configuration]))
-
-        #expect(DemoSeeder.completeOnboardingAsGuest(in: context))
-        let user = try #require(try AccountManager(modelContext: context).loadPrimaryUser())
-        #expect(user.hasCompletedOnboarding)
-        #expect(user.displayName == DemoSeeder.demoDisplayName)
-        #expect(user.appleUserID == nil)
-
-        // A rename in the app survives another launch.
-        user.displayName = "Grace"
-        try context.save()
-        #expect(DemoSeeder.completeOnboardingAsGuest(in: context))
-        #expect(try context.fetchCount(FetchDescriptor<User>()) == 1)
-        #expect(user.displayName == "Grace")
-    }
-
-    /// Review P2: a user who started onboarding keeps name, picture and
-    /// Apple link; only the onboarding flag is set.
-    @Test func skipOnboardingKeepsAnExistingUnfinishedProfile() throws {
-        let schema = Schema([User.self])
-        let configuration = ModelConfiguration(
-            "Tests-DemoOnboardingExisting-\(UUID().uuidString)",
-            schema: schema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
-        )
-        let context = ModelContext(try ModelContainer(for: schema, configurations: [configuration]))
-        let existing = User(email: "guest@wave.local", displayName: "Grace", firebaseUID: nil)
-        existing.profileImageData = Data([1, 2, 3])
-        existing.appleUserID = "apple-123"
-        existing.nameIsProvisional = true
-        context.insert(existing)
-        try context.save()
-
-        #expect(DemoSeeder.completeOnboardingAsGuest(in: context))
-
-        #expect(try context.fetchCount(FetchDescriptor<User>()) == 1)
-        #expect(existing.hasCompletedOnboarding)
-        #expect(existing.displayName == "Grace")
-        #expect(existing.profileImageData == Data([1, 2, 3]))
-        #expect(existing.appleUserID == "apple-123")
-        #expect(existing.nameIsProvisional)
-    }
-
     // MARK: - Sync guard
 
     @Test func refusesWhileICloudSyncIsEnabled() throws {
@@ -325,6 +271,10 @@ struct DemoSeederTests {
         let words = Array(repeating: "Wort", count: 600).joined(separator: " ")
         #expect(DemoSeeder.readingMinutes(forHTML: "<p>\(words)</p>") == 3)
         #expect(DemoSeeder.readingMinutes(forHTML: "<p>kurz</p>") == 1)
+    }
+
+    @Test func launchArgumentsMatchUITests() {
+        #expect(DemoSeeder.launchArgument == "WAVE_DEMO_SEED")
     }
 }
 #endif

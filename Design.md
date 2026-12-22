@@ -19,7 +19,7 @@ App chrome accent is user-selectable via six presets (Orange default, Blue, Gree
 | `accent` | preset tint | preset tint | Controls via root `.tint` → `Color.accentColor`. |
 | `accentSecondary` | accent @ 85% | accent @ 85% | Hover/highlight state, gradient endpoints. |
 | `waveAccentFill` | preset solid | same solid | Pills/buttons/badges with white labels (`onAccent`); via environment only. Never put white labels on `accent`: it turns light in dark mode. |
-| `background` | `.white` | reading-theme page | App root follows the active reading theme; values here are the Standard theme. |
+| `background` | `.white` | reading-theme page | App root follows the active reading theme; values here are the Light theme. |
 | `surfacePrimary` | `.white` | one step lighter than `background` | Card / list-row body. In dark mode cards are lifted above the page, never darker. |
 | `surfaceSecondary` | `#F5F5F5` | `#1A1A1A` | Filter chips, secondary panels. |
 | `surfaceTertiary` | `#EBEBEB` | `#222222` | Decorative containers, separators. |
@@ -29,11 +29,11 @@ Implementation: `AppAccentPreset` + `Wave/DesignSystem/DesignTokens.swift` → `
 
 ## Reading Themes
 
-Six themes drive the **reader body** (not app chrome): Standard (light), Sepia, Paper, Dark, Forest, Ocean, High Contrast. Themes filter by current `colorScheme` — light mode sees only light themes, dark mode only dark themes. Auto-flip when iOS switches via sunset schedule (`AppearanceAutoSyncModifier` at WaveApp root).
+Six themes drive the **reader body** and the page background of the app (`WaveBackground`), not its controls. Light: Light (default), Sepia, Paper. Dark: Dark, Forest, Ocean. Themes filter by current `colorScheme` — light mode sees only light themes, dark mode only dark themes. Auto-flip when iOS switches via sunset schedule (`AppearanceAutoSyncModifier` at WaveApp root).
 
-Source of truth: `ReadingTheme` enum in `Wave/Models/` + `@AppStorage(Constants.UserDefaultsKeys.readingTheme)`. Themes also gate `WaveBackground` (subtle accent tint in dark mode only).
+Source of truth: `ReadingTheme` enum in `Wave/Models/` + `@AppStorage(Constants.UserDefaultsKeys.readingTheme)`. In dark mode `WaveBackground` adds a subtle tint of the theme's accent.
 
-Reader font lives in parallel: `ReaderFontFamily` (six families — System, New York, Georgia, Palatino, Bookerly, Literata). Selected font applies **globally** across 14 content views, not just the reader.
+Reader font lives in parallel: `ReaderFontFamily` (five families — SF Pro (default), New York, Georgia, Palatino, SF Mono). The selected font applies **globally** across the app's content views, not just the reader.
 
 ## Typography
 
@@ -106,7 +106,7 @@ The shared component layer lives in `Wave/DesignSystem/`. New screens consume fr
 
 A finite "edition of the day", opened from the newspaper button in Home's top bar and presented full screen (newspaper layout with a magazine-style cover).
 
-- **Cover:** the newest image story runs full-bleed beneath the bar, with the nameplate "Der Tag" and the date on top. Scrims belong to the text they protect, not to a fixed part of the photo. A day without any image opens with the plain nameplate instead.
+- **Cover:** the newest image story runs full-bleed beneath the bar, with the nameplate "Der Tag" and the date on top. Only the photo and its scrims extend under side bars and side margins (iPhone Duo, iPhone in landscape); text stays inside the safe area. Scrims belong to the text they protect, not to a fixed part of the photo. A day without any image opens with the plain nameplate instead.
 - **Page:** newspaper sections separated by hairlines and small-caps labels ("Im Bild", "Kurz notiert", "Außerdem"). No cards, no shadows, no glass in content. Stories without an image become text briefs.
 - **Layout follows the measured width**, never the device type: one column with two-up picture rows when narrow, three- and four-column rows from 620 pt. Accessibility text sizes halve the columns and drop side thumbnails.
 - **Type and colour** follow the chosen reader font and the app page colours, like Home.
@@ -163,7 +163,7 @@ State changes via `.contentTransition(.symbolEffect(.replace))` where the symbol
 - **iOS 26 native-first.** Build the native path first using Apple system components and APIs.
 - **iOS 18.6 explicit fallback.** Only after the iOS 26 path is defined and shipped.
 - **No custom imitation of native.** If iOS provides it (TabView, NavigationStack, glass APIs), use it. Don't reimplement.
-- **iPad: NavigationSplitView, three columns by default** (two columns selectable in the layout menu) via `iPadSidebarView`, branched on `horizontalSizeClass` in `ContentView`. Drag & drop for feed organization. Keyboard shortcuts: `⌘F` search, `⌘,` settings, `⌘1` home, `⌘2` saved, `⌘3` feeds management (no `⌘R`/arrow-key nav yet). Sidebar: Home → Feeds (management = `FeedsTabView`) → Gespeichert → Suche; feed/folder quick list remains for reading.
+- **iPad: NavigationSplitView, three columns by default** (two columns selectable in the layout menu) via `iPadSidebarView`, branched on `horizontalSizeClass` in `ContentView`. Drag & drop for feed organization. Keyboard shortcuts: `⌘F` search, `⌘,` settings, `⌘1` home, `⌘2` saved, `⌘3` feeds management (no `⌘R`/arrow-key nav yet). Sidebar: Home → Feeds (management = `FeedsTabView`) → Gespeichert → Suche; feed/folder quick list remains for reading. Folder icons carry the folder's own colour, as in the feeds list; only on the solid accent highlight they take the row's foreground, on the pale one the colour stays. As a drop target, name and icon turn to the accent colour; on the solid accent highlight the icon keeps the row's foreground, where an accent icon would be invisible.
 
 ## Where to look in code
 

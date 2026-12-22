@@ -7,7 +7,7 @@ import SwiftData
 struct FeedLocalUnreadTests {
     private func makeContext() throws -> ModelContext {
         let schema = Schema([RSSFeed.self, FeedLocalState.self, Article.self, Folder.self, User.self])
-        let config = ModelConfiguration(isStoredInMemoryOnly: true, cloudKitDatabase: .none)
+        let config = TestStores.configuration()
         let container = try ModelContainer(for: schema, configurations: [config])
         return ModelContext(container)
     }
@@ -112,17 +112,18 @@ struct FeedLocalUnreadTests {
             Article.self, User.self, ReadingProgress.self, ReadingProfile.self, ReadingStats.self,
             FeedLocalState.self
         ])
+        // Stays in memory on purpose: the test is about CloudKit validation,
+        // and a file store with CloudKit would talk to iCloud. It is the only
+        // in-memory store of this container and runs on the main thread (B-105).
         let cloud = ModelConfiguration(
             "CloudUnique-\(UUID().uuidString)",
             schema: cloudSchema,
             isStoredInMemoryOnly: true,
             cloudKitDatabase: .automatic
         )
-        let local = ModelConfiguration(
+        let local = TestStores.configuration(
             "LocalUnique-\(UUID().uuidString)",
-            schema: localSchema,
-            isStoredInMemoryOnly: true,
-            cloudKitDatabase: .none
+            schema: localSchema
         )
         _ = try ModelContainer(for: schema, configurations: [cloud, local])
     }
